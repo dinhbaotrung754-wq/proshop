@@ -1,0 +1,3030 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Shop ID Apple Shadowrocket & iCloud VIP</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Inter & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        html, body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0f19;
+            color: #e2e8f0;
+            overflow-x: hidden;
+            touch-action: pan-x pan-y;
+            -ms-touch-action: pan-x pan-y;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+            zoom: 1;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b0f19;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+        .glass-card {
+            background: rgba(17, 24, 39, 0.88);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(51, 65, 85, 0.65);
+        }
+        .pulse-dot {
+            box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+            animation: pulse-green 2s infinite;
+        }
+        @keyframes pulse-green {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes balanceFlash {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.85); background-color: rgba(16, 185, 129, 0.28); }
+            50% { transform: scale(1.06); box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); background-color: rgba(16, 185, 129, 0.35); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+        .balance-flash {
+            animation: balanceFlash 1.2s ease-out 2;
+            border-color: rgba(52, 211, 153, 0.9) !important;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-blue-500 selection:text-white">
+
+    <!-- Toast Notification (Thay thế alert) -->
+    <div id="toastContainer" class="fixed top-4 right-4 z-[120] flex flex-col gap-2 max-w-[92vw] sm:max-w-sm pointer-events-none"></div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-40 glass-card border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <!-- Brand -->
+            <a href="#" onclick="switchMainTab('free'); return false;" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/20 group-hover:scale-105 transition">
+                    <i class="fa-brands fa-apple text-white text-lg sm:text-xl"></i>
+                </div>
+                <div>
+                    <h1 id="headerShopName" class="font-extrabold text-xs sm:text-sm md:text-base text-white tracking-tight leading-tight">SHOP ID APPLE & ICLOUD VIP</h1>
+                    <div class="flex items-center gap-1.5 text-[10px] sm:text-[11px] text-emerald-400 font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 pulse-dot"></span>
+                        <span>Hệ thống bán & CTV tự động 24/7</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- User Wallet / Auth Status + Admin -->
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <!-- Khi chưa đăng nhập -->
+                <div id="headerGuestActions" class="flex items-center gap-1.5">
+                    <button onclick="openAuthModal('login')" class="px-3 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+                        <i class="fa-solid fa-right-to-bracket mr-1 text-blue-400"></i>Đăng Nhập
+                    </button>
+                    <button onclick="openAuthModal('register')" class="px-3 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-500 text-white transition shadow-lg shadow-blue-600/20">
+                        <i class="fa-solid fa-user-plus mr-1"></i>Đăng Ký
+                    </button>
+                </div>
+
+                <!-- Khi đã đăng nhập -->
+                <div id="headerUserStatus" class="hidden flex items-center gap-1.5 sm:gap-2">
+                    <div id="headerBalancePill" onclick="switchMainTab('deposit')" class="cursor-pointer flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-xl bg-emerald-950/60 hover:bg-emerald-900/60 border border-emerald-500/40 text-[11px] transition" title="Số dư hiện tại của bạn">
+                        <i class="fa-solid fa-coins text-emerald-400"></i>
+                        <span class="hidden sm:inline text-slate-300">Số dư:</span>
+                        <span id="headerMainBalance" class="font-extrabold text-emerald-400">0đ</span>
+                        <span class="hidden md:inline text-slate-700">|</span>
+                        <span class="hidden md:inline text-slate-400">HH:</span>
+                        <span id="headerCommBalance" class="hidden md:inline font-extrabold text-amber-400">0đ</span>
+                    </div>
+                    <button onclick="switchMainTab('deposit')" class="px-2.5 py-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-emerald-400 text-xs font-bold transition" title="Nạp tiền">
+                        <i class="fa-solid fa-wallet mr-1"></i><span class="hidden sm:inline">Nạp Tiền</span>
+                    </button>
+                    <div class="relative">
+                        <button onclick="toggleUserDropdown()" class="px-2.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-white flex items-center gap-1.5 transition">
+                            <i class="fa-solid fa-circle-user text-blue-400"></i>
+                            <span id="headerUserName" class="max-w-[85px] truncate">Thành viên</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                        </button>
+                        <div id="userDropdownMenu" class="hidden absolute right-0 mt-2 w-56 rounded-2xl glass-card border border-slate-700 shadow-2xl p-2 z-50 space-y-1 text-xs">
+                            <div class="px-3 py-2 border-b border-slate-800 space-y-1">
+                                <div class="font-bold text-white truncate" id="dropUserFullName">Người dùng</div>
+                                <div class="text-[11px] text-slate-400" id="dropUserPhone">09xxxxxxxx</div>
+                                <div class="flex justify-between text-[11px] pt-1">
+                                    <span class="text-slate-400">Số dư:</span>
+                                    <span class="font-bold text-emerald-400" id="dropMainBal">0đ</span>
+                                </div>
+                                <div class="flex justify-between text-[11px]">
+                                    <span class="text-slate-400">Hoa hồng:</span>
+                                    <span class="font-bold text-amber-400" id="dropCommBal">0đ</span>
+                                </div>
+                            </div>
+                            <button onclick="switchMainTab('deposit'); toggleUserDropdown(true)" class="w-full text-left px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2">
+                                <i class="fa-solid fa-plus-circle text-emerald-400 w-4"></i> Nạp tiền tài khoản
+                            </button>
+                            <button onclick="switchMainTab('affiliate'); toggleUserDropdown(true)" class="w-full text-left px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2">
+                                <i class="fa-solid fa-hand-holding-dollar text-amber-400 w-4"></i> Hoa hồng & Rút tiền
+                            </button>
+                            <button onclick="switchMainTab('orders'); toggleUserDropdown(true)" class="w-full text-left px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2">
+                                <i class="fa-solid fa-receipt text-blue-400 w-4"></i> Lịch sử mua ID
+                            </button>
+                            <button onclick="handleUserLogout()" class="w-full text-left px-3 py-2 rounded-xl hover:bg-red-950/60 text-red-400 flex items-center gap-2 border-t border-slate-800 mt-1 pt-2">
+                                <i class="fa-solid fa-right-from-bracket w-4"></i> Đăng xuất
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nút Admin -->
+                <button onclick="openAdminModal()" title="Quản trị Admin" class="p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition">
+                    <i class="fa-solid fa-user-shield"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Sub-Navigation Tabs (Mobile & Desktop) -->
+        <div class="border-t border-slate-800/80 bg-slate-950/60">
+            <div class="max-w-6xl mx-auto px-3 sm:px-4 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+                <button onclick="switchMainTab('free')" id="navBtnFree" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white transition">
+                    <i class="fa-solid fa-shield-check mr-1"></i>Xác Minh & Hướng Dẫn
+                </button>
+                <button onclick="switchMainTab('vip')" id="navBtnVip" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800/90 hover:bg-slate-700 text-slate-200 transition">
+                    <i class="fa-solid fa-crown text-amber-400 mr-1"></i>Bảng Giá Mua ID
+                </button>
+                <button onclick="switchMainTab('deposit')" id="navBtnDeposit" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800/90 hover:bg-slate-700 text-slate-200 transition">
+                    <i class="fa-solid fa-wallet text-emerald-400 mr-1"></i>Nạp Tiền
+                </button>
+                <button onclick="switchMainTab('affiliate')" id="navBtnAffiliate" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800/90 hover:bg-slate-700 text-slate-200 transition">
+                    <i class="fa-solid fa-share-nodes text-pink-400 mr-1"></i>Chia Sẻ & Rút Hoa Hồng
+                </button>
+                <button onclick="switchMainTab('orders')" id="navBtnOrders" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800/90 hover:bg-slate-700 text-slate-200 transition">
+                    <i class="fa-solid fa-clock-rotate-left text-cyan-400 mr-1"></i>Đơn Hàng Của Tôi
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-4 py-5 sm:py-7 space-y-6">
+
+        <!-- Hero Section -->
+        <section class="glass-card rounded-2xl p-5 sm:p-7 relative overflow-hidden">
+            <div class="absolute -top-24 -right-24 w-64 h-64 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-indigo-600/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+                <div class="space-y-2.5 max-w-2xl">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold">
+                            <i class="fa-solid fa-crown"></i> Kho ID Apple & iCloud Bản Quyền Riêng Tư
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-500/15 border border-pink-500/30 text-pink-400 text-xs font-semibold">
+                            <i class="fa-solid fa-percent"></i> Hoa hồng CTV <span id="heroCommRateText">20%</span>
+                        </span>
+                    </div>
+                    <h2 class="text-xl sm:text-3xl font-extrabold text-white leading-snug">
+                        Mua & Thuê ID Apple Tải <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Shadowrocket</span> & iCloud VIP
+                    </h2>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Không cấp miễn phí tránh khóa tài khoản! Đăng ký tài khoản để nạp tiền tự động nhận ID Apple / iCloud bản quyền, hoặc chia sẻ link giới thiệu nhận <strong class="text-amber-400">hoa hồng rút về ngân hàng</strong>.
+                    </p>
+                    <!-- App Badges -->
+                    <div class="flex flex-wrap gap-1.5 pt-1">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-slate-200 flex items-center gap-1.5">
+                            <i class="fa-solid fa-paper-plane text-sky-400"></i> Shadowrocket
+                        </span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-slate-200 flex items-center gap-1.5">
+                            <i class="fa-solid fa-heart text-amber-400"></i> Locket Gold
+                        </span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-slate-200 flex items-center gap-1.5">
+                            <i class="fa-solid fa-cube text-emerald-400"></i> Minecraft
+                        </span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 border border-slate-700 text-xs text-slate-200 flex items-center gap-1.5">
+                            <i class="fa-solid fa-scissors text-purple-400"></i> CapCut Pro
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Quick Contact & Action Card -->
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 flex flex-col gap-2.5 min-w-[265px]">
+                    <div class="text-xs text-slate-400 font-medium flex items-center justify-between gap-2">
+                        <span>Hotline / Zalo:</span>
+                        <div class="flex items-center gap-1.5">
+                            <span id="heroPhoneDisplay" class="text-white font-bold">0354.119.216</span>
+                            <button onclick="copyPhoneDirect()" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px]" title="Copy SĐT">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-400 font-medium flex items-center justify-between gap-2">
+                        <span>Gmail hỗ trợ:</span>
+                        <div class="flex items-center gap-1.5 truncate">
+                            <span id="heroEmailDisplay" class="text-slate-200 font-semibold truncate max-w-[145px]">hcacem75@gmail.com</span>
+                            <button onclick="copyEmailDirect()" class="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px]" title="Copy Gmail">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <a id="heroZaloLink" href="https://zalo.me/0354119216" target="_blank" class="py-2 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition">
+                            <i class="fa-solid fa-comment-dots"></i> Zalo Admin
+                        </a>
+                        <a id="heroMailLink" href="mailto:hcacem75@gmail.com" class="py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-xs flex items-center justify-center gap-1.5 transition">
+                            <i class="fa-solid fa-envelope text-rose-400"></i> Gmail
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="switchMainTab('deposit')" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition shadow-lg shadow-emerald-600/20">
+                            <i class="fa-solid fa-wallet"></i> Nạp Tiền
+                        </button>
+                        <button onclick="switchMainTab('affiliate')" class="py-2.5 px-3 rounded-xl bg-gradient-to-r from-pink-600 to-rose-500 hover:from-pink-500 hover:to-rose-400 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition shadow-lg shadow-pink-600/20">
+                            <i class="fa-solid fa-sack-dollar"></i> Kiếm Tiền
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             TAB 1: LUỒNG HƯỚNG DẪN & BÀI KIỂM TRA CHỐNG KHÓA MÁY
+             ========================================================= -->
+        <div id="sectionFreeId" class="space-y-6">
+            
+            <!-- Cảnh báo đỏ bắt buộc -->
+            <div class="rounded-2xl bg-red-950/50 border-2 border-red-500/70 p-4 sm:p-5 shadow-lg shadow-red-950/30">
+                <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-red-500/20 text-red-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-triangle-exclamation text-xl"></i>
+                    </div>
+                    <div class="space-y-1">
+                        <h3 class="text-red-400 font-extrabold text-sm sm:text-base uppercase tracking-wide">
+                            Cảnh Báo Quan Trọng — Đọc Kỹ Trước Khi Dùng!
+                        </h3>
+                        <p class="text-red-200 text-xs sm:text-sm leading-relaxed">
+                            <strong>CHỈ ĐĂNG NHẬP VÀO APP STORE!</strong> Tuyệt đối <strong>KHÔNG</strong> đăng nhập vào <strong>Cài đặt (iCloud)</strong>. Nếu cố tình đăng nhập iCloud sẽ bị khóa máy vĩnh viễn và chúng tôi không chịu trách nhiệm.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Khu vực Bước 1: Hướng dẫn 3 bước có đếm ngược -->
+            <div id="stepGuideCard" class="glass-card rounded-2xl p-5 sm:p-6 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-blue-400">Giai đoạn 1 / 2</span>
+                        <h3 class="text-lg sm:text-xl font-bold text-white">Hướng Dẫn Đăng Nhập An Toàn</h3>
+                    </div>
+                    <span id="guideProgressBadge" class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30 text-xs font-semibold">
+                        Đã đọc: 0 / 3 bước
+                    </span>
+                </div>
+
+                <!-- 3 Bước Chi Tiết -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- Bước 1 -->
+                    <div id="guideBox1" class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4 flex flex-col justify-between gap-4 transition">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-1 rounded-lg bg-blue-600/20 text-blue-400 font-bold text-xs">Bước 1</span>
+                                <i id="iconStep1" class="fa-regular fa-circle text-slate-600"></i>
+                            </div>
+                            <h4 class="font-bold text-white text-sm">Mở App Store & Đăng Xuất</h4>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Mở ứng dụng <strong class="text-slate-200">App Store</strong> (biểu tượng chữ A màu xanh) -> Bấm vào Avatar góc trên bên phải -> Kéo xuống dưới cùng chọn <strong class="text-slate-200">Đăng xuất</strong> -> Đăng nhập ID được cấp.
+                            </p>
+                        </div>
+                        <button id="btnStep1" onclick="startStepTimer(1)" class="w-full py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs transition">
+                            Tôi đã hiểu Bước 1
+                        </button>
+                    </div>
+
+                    <!-- Bước 2 -->
+                    <div id="guideBox2" class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4 flex flex-col justify-between gap-4 transition opacity-75">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-1 rounded-lg bg-blue-600/20 text-blue-400 font-bold text-xs">Bước 2</span>
+                                <i id="iconStep2" class="fa-regular fa-circle text-slate-600"></i>
+                            </div>
+                            <h4 class="font-bold text-white text-sm">Bỏ Qua Bảo Mật Apple ID</h4>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Khi hiện bảng <em>"Bảo mật tài khoản Apple"</em>, tuyệt đối không bấm Tiếp tục! Hãy bấm <strong class="text-amber-400">"Các lựa chọn khác"</strong> -> Sau đó chọn <strong class="text-emerald-400">"Không nâng cấp"</strong>.
+                            </p>
+                        </div>
+                        <button id="btnStep2" onclick="startStepTimer(2)" disabled class="w-full py-2.5 px-3 rounded-xl bg-slate-800 text-slate-500 font-semibold text-xs cursor-not-allowed transition">
+                            Hoàn thành Bước 1 trước
+                        </button>
+                    </div>
+
+                    <!-- Bước 3 -->
+                    <div id="guideBox3" class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4 flex flex-col justify-between gap-4 transition opacity-75">
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-1 rounded-lg bg-blue-600/20 text-blue-400 font-bold text-xs">Bước 3</span>
+                                <i id="iconStep3" class="fa-regular fa-circle text-slate-600"></i>
+                            </div>
+                            <h4 class="font-bold text-white text-sm">Tải App & Đăng Xuất Ngay</h4>
+                            <p class="text-slate-400 text-xs leading-relaxed">
+                                Bấm Avatar góc phải -> Chọn mục <strong class="text-slate-200">"Ứng dụng" (Apps)</strong> -> Tìm Shadowrocket hoặc app cần tải và bấm biểu tượng đám mây. Tải xong hãy <strong class="text-red-400">Đăng xuất ngay</strong>!
+                            </p>
+                        </div>
+                        <button id="btnStep3" onclick="startStepTimer(3)" disabled class="w-full py-2.5 px-3 rounded-xl bg-slate-800 text-slate-500 font-semibold text-xs cursor-not-allowed transition">
+                            Hoàn thành Bước 2 trước
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Nút xác nhận đã đọc toàn bộ hướng dẫn -->
+                <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 bg-slate-900/60 p-4 rounded-xl border border-slate-800">
+                    <p class="text-xs text-slate-400 text-center sm:text-left">
+                        Hoàn thành đủ 3 bước trên để mở khóa bài kiểm tra nhanh 2 câu hỏi trước khi mua tài khoản.
+                    </p>
+                    <button id="btnConfirmGuide" onclick="unlockQuizSection()" disabled class="w-full sm:w-auto py-3 px-6 rounded-xl bg-slate-800 text-slate-500 font-bold text-xs sm:text-sm cursor-not-allowed transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-lock"></i> Xác Nhận Đã Đọc Hướng Dẫn
+                    </button>
+                </div>
+            </div>
+
+            <!-- Khu vực Bước 2: Bài kiểm tra kiến thức 2 câu hỏi -->
+            <div id="quizSectionCard" class="hidden glass-card rounded-2xl p-5 sm:p-6 space-y-5 fade-in border-blue-500/40">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Giai đoạn 2 / 2</span>
+                        <h3 class="text-lg sm:text-xl font-bold text-white">Kiểm Tra Nhanh Chống Khóa Máy</h3>
+                    </div>
+                    <span class="px-3 py-1 rounded-full bg-blue-500/15 text-blue-400 text-xs font-semibold">
+                        Trả lời đúng 2/2 để mở khóa gói mua
+                    </span>
+                </div>
+
+                <!-- Khung thông báo mắng "Ngu!" & đếm ngược phạt 10s khi trả lời sai -->
+                <div id="quizPenaltyBanner" class="hidden rounded-2xl bg-red-950/90 border-2 border-red-500 p-4 text-red-200 flex items-start gap-3 fade-in">
+                    <div class="w-10 h-10 rounded-xl bg-red-500/20 text-red-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i class="fa-solid fa-skull-crossbones text-xl"></i>
+                    </div>
+                    <div class="space-y-1">
+                        <h4 id="quizPenaltyTitle" class="font-extrabold text-red-400 text-sm sm:text-base uppercase">
+                            Ngu! Xem lại hướng dẫn đi rồi quay lại đây trả lời!
+                        </h4>
+                        <p id="quizPenaltyDesc" class="text-xs text-red-200">
+                            Đọc không kỹ hướng dẫn mà đòi dùng ID à? Đợi hết <strong class="text-amber-300">10s</strong> phạt rồi chọn lại cho đúng!
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <!-- Câu hỏi 1 -->
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-3">
+                        <p class="font-bold text-sm text-white">
+                            <span class="text-blue-400">Câu 1:</span> Khi đăng nhập hiện bảng <em>"Bảo mật tài khoản Apple"</em> thì bạn phải bấm chọn dòng nào?
+                        </p>
+                        <div class="space-y-2 text-xs sm:text-sm">
+                            <label class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition">
+                                <input type="radio" name="q1" value="wrong1" class="accent-blue-500 w-4 h-4">
+                                <span>Bấm "Tiếp tục" để nhập số điện thoại</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition">
+                                <input type="radio" name="q1" value="correct" class="accent-blue-500 w-4 h-4">
+                                <span class="font-medium text-slate-100">Bấm "Các lựa chọn khác"</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition">
+                                <input type="radio" name="q1" value="wrong2" class="accent-blue-500 w-4 h-4">
+                                <span>Đăng nhập thẳng vào Cài đặt iCloud</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Câu hỏi 2 -->
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-3">
+                        <p class="font-bold text-sm text-white">
+                            <span class="text-blue-400">Câu 2:</span> Sau khi bấm <em>"Các lựa chọn khác"</em>, màn hình tiếp theo bạn chọn gì?
+                        </p>
+                        <div class="space-y-2 text-xs sm:text-sm">
+                            <label class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition">
+                                <input type="radio" name="q2" value="wrong1" class="accent-blue-500 w-4 h-4">
+                                <span>Bật xác thực hai yếu tố</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition">
+                                <input type="radio" name="q2" value="wrong2" class="accent-blue-500 w-4 h-4">
+                                <span>Nâng cấp bảo mật tài khoản</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition">
+                                <input type="radio" name="q2" value="correct" class="accent-blue-500 w-4 h-4">
+                                <span class="font-medium text-slate-100">Chọn "Không nâng cấp"</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-end">
+                    <button id="btnSubmitQuiz" onclick="submitQuiz()" class="w-full sm:w-auto py-3 px-8 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-unlock-keyhole"></i> Kiểm Tra & Mở Khóa Bảng Giá Mua
+                    </button>
+                </div>
+            </div>
+
+            <!-- Khu vực Bước 3: Bảng giá mua/thuê iCloud & ID Apple sau khi vượt qua bài kiểm tra (KHÔNG CÓ FREE) -->
+            <div id="accountListSection" class="hidden glass-card rounded-2xl p-5 sm:p-6 space-y-5 fade-in border-amber-500/40">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">
+                            <i class="fa-solid fa-crown text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-bold text-white">Đã Mở Khóa Bảng Giá Mua ID Apple & iCloud</h3>
+                            <p class="text-xs text-slate-400">Không còn cấp ID miễn phí — Chọn gói và thanh toán bằng Số Dư Web hoặc Quét QR để nhận ID ngay</p>
+                        </div>
+                    </div>
+                    <span class="px-3 py-1.5 rounded-xl bg-red-500/15 border border-red-500/30 text-red-300 text-xs font-semibold">
+                        <i class="fa-solid fa-lock mr-1"></i> Không cấp ID Free
+                    </span>
+                </div>
+
+                <!-- Danh sách gói trả phí mở khóa sau khi pass quiz -->
+                <div id="unlockedPaidPackagesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+
+                <!-- Danh sách kho tài khoản đang sẵn hàng -->
+                <div class="pt-3 border-t border-slate-800 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-sm font-bold text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-server text-emerald-400"></i> Kho Tài Khoản Sẵn Hàng Giao Ngay:
+                        </h4>
+                        <span class="text-[11px] text-slate-400">Mở khóa tự động khi mua bằng số dư</span>
+                    </div>
+                    <div id="publicAccountsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========================================================
+             TAB 2: BẢNG GIÁ MUA & THUÊ ID APPLE / ICLOUD VIP
+             ========================================================= -->
+        <div id="sectionVipPackages" class="hidden space-y-6 fade-in">
+            <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Dịch vụ trả phí chính chủ</span>
+                        <h3 class="text-lg sm:text-2xl font-bold text-white">Bảng Giá Mua & Thuê ID Apple / iCloud VIP</h3>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1">Thanh toán bằng Số Dư Tài Khoản (nhận ID ngay trên web) hoặc Quét QR MoMo trực tiếp cho Admin.</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="switchMainTab('deposit')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white transition">
+                            <i class="fa-solid fa-plus mr-1"></i> Nạp Tiền Mua Ngay
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Danh sách gói VIP -->
+                <div id="publicVipGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+            </div>
+        </div>
+
+        <!-- =========================================================
+             TAB 3: NẠP TIỀN VÀO WEB (PHÊ DUYỆT THỦ CÔNG BỞI ADMIN)
+             ========================================================= -->
+        <div id="sectionDeposit" class="hidden space-y-6 fade-in">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Cột trái: Form tạo lệnh nạp & QR MoMo -->
+                <div class="lg:col-span-7 glass-card rounded-2xl p-5 sm:p-6 space-y-5">
+                    <div class="border-b border-slate-800 pb-4 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Nạp tiền qua MoMo / VietQR</span>
+                            <h3 class="text-lg sm:text-xl font-bold text-white">Nạp Tiền Vào Tài Khoản Web</h3>
+                        </div>
+                        <div class="text-right">
+                            <span class="block text-[11px] text-slate-400">Số dư hiện tại</span>
+                            <span id="depCurrentBalance" class="font-extrabold text-emerald-400 text-base">0đ</span>
+                        </div>
+                    </div>
+
+                    <div class="rounded-xl bg-amber-500/10 border border-amber-500/30 p-3.5 text-xs text-amber-200 flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-info text-amber-400 mt-0.5 text-sm"></i>
+                        <div>
+                            <strong>Lưu ý quy trình duyệt nạp:</strong> Sau khi chuyển khoản đúng nội dung và bấm <em>"Xác nhận đã chuyển khoản"</em>, hệ thống sẽ tạo lệnh <strong>Chờ Admin phê duyệt</strong>. Tiền sẽ được cộng ngay sau khi Admin kiểm tra biến động số dư!
+                        </div>
+                    </div>
+
+                    <!-- Chọn mệnh giá nhanh -->
+                    <div class="space-y-2">
+                        <label class="block text-xs font-semibold text-slate-300">1. Chọn nhanh mệnh giá nạp:</label>
+                        <div class="grid grid-cols-3 sm:grid-cols-5 gap-2">
+                            <button type="button" onclick="selectDepositPreset(20000)" class="dep-preset-btn py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-white transition">20.000đ</button>
+                            <button type="button" onclick="selectDepositPreset(50000)" class="dep-preset-btn py-2.5 rounded-xl bg-emerald-600/20 border-emerald-500 border text-xs font-bold text-emerald-300 transition">50.000đ</button>
+                            <button type="button" onclick="selectDepositPreset(100000)" class="dep-preset-btn py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-white transition">100.000đ</button>
+                            <button type="button" onclick="selectDepositPreset(200000)" class="dep-preset-btn py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-white transition">200.000đ</button>
+                            <button type="button" onclick="selectDepositPreset(500000)" class="dep-preset-btn py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-white transition">500.000đ</button>
+                        </div>
+                    </div>
+
+                    <!-- Nhập số tiền tùy ý -->
+                    <div class="space-y-2">
+                        <label class="block text-xs font-semibold text-slate-300">2. Hoặc nhập số tiền muốn nạp (tối thiểu 10.000đ):</label>
+                        <input type="number" id="depositAmountInput" value="50000" min="10000" step="1000" oninput="updateDepositQrPreview()" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white font-bold text-base focus:border-emerald-500 focus:outline-none">
+                    </div>
+
+                    <!-- Thông tin chuyển khoản & Nút tạo lệnh -->
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2.5 text-xs">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-400">Ngân hàng / Ví nhận:</span>
+                            <span id="depBankDisplay" class="font-bold text-pink-400">MoMo (VietQR / Napas 247)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-400">Tên người nhận:</span>
+                            <span id="depHolderDisplay" class="font-bold text-white uppercase">DINH BAO TRUNG</span>
+                        </div>
+                        <div class="flex justify-between items-center gap-2">
+                            <span class="text-slate-400">Số tài khoản:</span>
+                            <div class="flex items-center gap-1.5">
+                                <span id="depAccNoDisplay" class="font-mono font-bold text-cyan-400">PSP2621315300000068</span>
+                                <button onclick="copyTextById('depAccNoDisplay', 'Đã copy Số tài khoản!')" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 text-[11px]">Copy</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center gap-2">
+                            <span class="text-slate-400">Nội dung bắt buộc:</span>
+                            <div class="flex items-center gap-1.5">
+                                <span id="depTransferNoteDisplay" class="font-mono font-extrabold text-amber-400">NAP 0354119216</span>
+                                <button onclick="copyTextById('depTransferNoteDisplay', 'Đã copy Nội dung chuyển khoản!')" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 text-[11px]">Copy</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="submitDepositRequest()" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-extrabold text-sm shadow-lg shadow-emerald-600/25 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-qrcode"></i> Tạo Lệnh & Hiện QR Nạp Tiền
+                    </button>
+                </div>
+
+                <!-- Cột phải: Mã QR MoMo chỉ hiện sau khi bấm Tạo Lệnh & Hiện QR Nạp Tiền -->
+                <div id="depositQrPanel" class="hidden lg:col-span-5 glass-card rounded-2xl p-5 sm:p-6 flex flex-col items-center justify-center space-y-4 fade-in">
+                    <div class="text-center space-y-1">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30 text-[11px] font-bold">Lệnh nạp đang chờ chuyển khoản</span>
+                        <h4 class="font-bold text-white text-base">Quét Mã QR Để Nạp Tiền</h4>
+                        <p class="text-xs text-slate-400">Tự động điền sẵn số tiền & nội dung chuyển khoản</p>
+                    </div>
+                    <div class="bg-gradient-to-b from-pink-50 to-white rounded-2xl p-4 flex flex-col items-center justify-center space-y-2 border border-pink-200 w-full max-w-[290px]">
+                        <div class="flex items-center justify-center gap-2.5 text-[11px] font-extrabold">
+                            <span class="px-2 py-0.5 rounded bg-pink-600 text-white">momo</span>
+                            <span class="text-red-600">VIETQR</span>
+                            <span class="text-blue-700 italic">napas 247</span>
+                        </div>
+                        <img id="depositQrImg" src="" alt="QR Nạp Tiền MoMo" class="w-56 h-56 object-contain rounded-lg bg-white p-1" onerror="this.src='https://placehold.co/300x300/ffffff/be185d?text=MOMO+DINH+BAO+TRUNG'">
+                        <div class="text-center">
+                            <p id="depQrHolderCaption" class="text-xs font-extrabold text-slate-800 uppercase">DINH BAO TRUNG</p>
+                            <p id="depQrAmountCaption" class="text-xs font-bold text-pink-600">50.000đ</p>
+                        </div>
+                    </div>
+                    <div class="w-full pt-2 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+                        <span>Cần duyệt gấp?</span>
+                        <a id="depZaloSupportBtn" href="https://zalo.me/0354119216" target="_blank" class="text-blue-400 hover:underline font-semibold">
+                            <i class="fa-solid fa-comment-dots mr-1"></i> Nhắn Zalo Admin
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lịch sử nạp tiền của thành viên -->
+            <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+                <h4 class="font-bold text-white text-base flex items-center gap-2">
+                    <i class="fa-solid fa-list-check text-emerald-400"></i> Lịch Sử Nạp Tiền Của Bạn
+                </h4>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-xs">
+                        <thead>
+                            <tr class="border-b border-slate-800 text-slate-400 uppercase text-[11px]">
+                                <th class="py-3 px-3">Mã Lệnh</th>
+                                <th class="py-3 px-3">Số Tiền</th>
+                                <th class="py-3 px-3">Nội Dung CK</th>
+                                <th class="py-3 px-3">Thời Gian</th>
+                                <th class="py-3 px-3">Trạng Thái</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userDepositHistoryBody" class="divide-y divide-slate-800/70">
+                            <!-- Render bằng JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========================================================
+             TAB 4: CHIA SẺ NHẬN HOA HỒNG & RÚT TIỀN (TỐI THIỂU 100K)
+             ========================================================= -->
+        <div id="sectionAffiliate" class="hidden space-y-6 fade-in">
+            <!-- Thống kê & Link chia sẻ -->
+            <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-5">
+                <div class="border-b border-slate-800 pb-4 flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-pink-400">Chương trình Cộng Tác Viên</span>
+                        <h3 class="text-lg sm:text-xl font-bold text-white">Chia Sẻ Link Giới Thiệu — Nhận Hoa Hồng <span id="affRateBadge" class="text-amber-400">20%</span></h3>
+                    </div>
+                    <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-xs font-semibold">
+                        Rút tối thiểu: 100.000đ
+                    </span>
+                </div>
+
+                <!-- 4 Ô Thống kê -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-1">
+                        <span class="text-[11px] text-slate-400">Số dư hoa hồng khả dụng</span>
+                        <div id="affAvailableBalance" class="text-lg sm:text-2xl font-extrabold text-amber-400">0đ</div>
+                    </div>
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-1">
+                        <span class="text-[11px] text-slate-400">Thành viên đã giới thiệu</span>
+                        <div id="affInvitedCount" class="text-lg sm:text-2xl font-extrabold text-blue-400">0 người</div>
+                    </div>
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-1">
+                        <span class="text-[11px] text-slate-400">Tổng hoa hồng đã kiếm</span>
+                        <div id="affTotalEarned" class="text-lg sm:text-2xl font-extrabold text-emerald-400">0đ</div>
+                    </div>
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-1">
+                        <span class="text-[11px] text-slate-400">Đã rút thành công</span>
+                        <div id="affTotalWithdrawn" class="text-lg sm:text-2xl font-extrabold text-pink-400">0đ</div>
+                    </div>
+                </div>
+
+                <!-- Link & Mã giới thiệu -->
+                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-3">
+                    <p class="text-xs text-slate-300 font-medium">
+                        Gửi link hoặc mã giới thiệu bên dưới cho bạn bè đăng ký. Mỗi khi người được bạn giới thiệu <strong>nạp tiền được duyệt</strong>, bạn lập tức nhận <strong class="text-amber-400"><span id="affDescRate">20</span>% hoa hồng</strong> vào ví!
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+                        <div class="md:col-span-4 bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 flex items-center justify-between gap-2">
+                            <div class="truncate">
+                                <span class="block text-[10px] text-slate-500 uppercase">Mã Giới Thiệu Của Bạn</span>
+                                <span id="affRefCodeText" class="font-mono font-extrabold text-amber-400 text-sm">ĐĂNG NHẬP ĐỂ XEM</span>
+                            </div>
+                            <button onclick="copyRefCode()" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white shrink-0">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <div class="md:col-span-8 bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 flex items-center justify-between gap-2">
+                            <div class="truncate">
+                                <span class="block text-[10px] text-slate-500 uppercase">Link Chia Sẻ Nhận Hoa Hồng</span>
+                                <span id="affRefLinkText" class="font-mono text-xs text-cyan-400 truncate block">Đăng nhập để tạo link giới thiệu...</span>
+                            </div>
+                            <button onclick="copyRefLink()" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-bold text-white shrink-0">
+                                <i class="fa-solid fa-share-nodes mr-1"></i> Copy Link
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Khu vực Ngân hàng & Tạo lệnh rút tiền -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Cột trái: Thêm / Cập nhật Ngân hàng nhận tiền -->
+                <div class="lg:col-span-6 glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div class="border-b border-slate-800 pb-3">
+                        <h4 class="font-bold text-white text-base flex items-center gap-2">
+                            <i class="fa-solid fa-building-columns text-blue-400"></i> Thêm / Cập Nhật Ngân Hàng Rút Tiền
+                        </h4>
+                        <p class="text-xs text-slate-400 mt-0.5">Thông tin ngân hàng sẽ được lưu vào hồ sơ của bạn để Admin chuyển khoản hoa hồng.</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div>
+                            <label class="block text-xs text-slate-300 font-semibold mb-1">Chọn Ngân Hàng / Ví Điện Tử:</label>
+                            <select id="userBankNameSelect" class="w-full px-3.5 py-3 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white focus:border-blue-500 focus:outline-none">
+                                <option value="">-- Chọn ngân hàng nhận tiền --</option>
+                                <option value="Vietcombank (VCB)">Vietcombank (NH Ngoại Thương VN)</option>
+                                <option value="MB Bank (MB)">MB Bank (NH Quân Đội)</option>
+                                <option value="Techcombank (TCB)">Techcombank (NH Kỹ Thương VN)</option>
+                                <option value="BIDV">BIDV (NH Đầu Tư & Phát Triển VN)</option>
+                                <option value="VietinBank (CTG)">VietinBank (NH Công Thương VN)</option>
+                                <option value="Agribank">Agribank (NH Nông Nghiệp & PTNT)</option>
+                                <option value="ACB">ACB (NH Á Châu)</option>
+                                <option value="VPBank">VPBank (NH Việt Nam Thịnh Vượng)</option>
+                                <option value="TPBank">TPBank (NH Tiên Phong)</option>
+                                <option value="Sacombank (STB)">Sacombank (NH Sài Gòn Thương Tín)</option>
+                                <option value="VIB">VIB (NH Quốc Tế)</option>
+                                <option value="HDBank">HDBank (NH Phát Triển TP.HCM)</option>
+                                <option value="SHB">SHB (NH Sài Gòn - Hà Nội)</option>
+                                <option value="MSB">MSB (NH Hàng Hải VN)</option>
+                                <option value="OCB">OCB (NH Phương Đông)</option>
+                                <option value="SeABank">SeABank (NH Đông Nam Á)</option>
+                                <option value="Eximbank">Eximbank (NH Xuất Nhập Khẩu)</option>
+                                <option value="LPBank">LPBank (NH Lộc Phát Việt Nam)</option>
+                                <option value="Nam A Bank">Nam A Bank (NH Nam Á)</option>
+                                <option value="Ví MoMo">Ví Điện Tử MoMo</option>
+                                <option value="Ví ZaloPay">Ví Điện Tử ZaloPay</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs text-slate-300 font-semibold mb-1">Số Tài Khoản Ngân Hàng / SĐT Ví:</label>
+                            <input type="text" id="userBankAccNoInput" placeholder="Nhập chính xác số tài khoản..." class="w-full px-3.5 py-3 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white font-mono focus:border-blue-500 focus:outline-none">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs text-slate-300 font-semibold mb-1">Tên Chủ Tài Khoản (Viết hoa không dấu):</label>
+                            <input type="text" id="userBankHolderInput" placeholder="VD: NGUYEN VAN A" oninput="this.value = this.value.toUpperCase()" class="w-full px-3.5 py-3 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white uppercase focus:border-blue-500 focus:outline-none">
+                        </div>
+
+                        <button onclick="saveUserBankInfo()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm transition shadow-lg shadow-blue-600/20">
+                            <i class="fa-solid fa-floppy-disk mr-1"></i> Lưu Thông Tin Ngân Hàng
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Tạo lệnh rút tiền hoa hồng (Tối thiểu 100k) -->
+                <div class="lg:col-span-6 glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+                    <div class="border-b border-slate-800 pb-3 flex items-center justify-between">
+                        <div>
+                            <h4 class="font-bold text-white text-base flex items-center gap-2">
+                                <i class="fa-solid fa-money-bill-transfer text-amber-400"></i> Rút Tiền Hoa Hồng
+                            </h4>
+                            <p class="text-xs text-slate-400 mt-0.5">Hạn mức rút tối thiểu: <strong class="text-amber-400">100.000đ</strong> / lần</p>
+                        </div>
+                        <span id="withdrawBoxCommBal" class="px-3 py-1 rounded-xl bg-amber-500/15 text-amber-400 font-extrabold text-xs">0đ</span>
+                    </div>
+
+                    <!-- Hiển thị ngân hàng đang liên kết -->
+                    <div id="linkedBankPreviewBox" class="rounded-xl bg-slate-900/90 border border-slate-800 p-3.5 text-xs space-y-1">
+                        <span class="text-slate-400">Tài khoản nhận tiền đã lưu:</span>
+                        <div id="linkedBankDetailText" class="font-bold text-slate-300">Chưa liên kết ngân hàng. Vui lòng thêm bên trái!</div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <label class="text-xs text-slate-300 font-semibold">Số tiền hoa hồng muốn rút (VNĐ):</label>
+                                <button type="button" onclick="fillMaxWithdraw()" class="text-[11px] text-amber-400 hover:underline font-semibold">Rút tất cả</button>
+                            </div>
+                            <input type="number" id="withdrawAmountInput" placeholder="Nhập số tiền >= 100.000đ" min="100000" step="10000" class="w-full px-3.5 py-3 rounded-xl bg-slate-950 border border-slate-700 text-sm font-bold text-white focus:border-amber-500 focus:outline-none">
+                        </div>
+
+                        <button onclick="submitWithdrawRequest()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-extrabold text-xs sm:text-sm transition shadow-lg shadow-amber-500/20">
+                            <i class="fa-solid fa-hand-holding-dollar mr-1"></i> Gửi Lệnh Rút Hoa Hồng (Tối Thiểu 100K)
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lịch sử rút hoa hồng -->
+            <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+                <h4 class="font-bold text-white text-base flex items-center gap-2">
+                    <i class="fa-solid fa-clock-rotate-left text-amber-400"></i> Lịch Sử Rút Tiền Hoa Hồng
+                </h4>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-xs">
+                        <thead>
+                            <tr class="border-b border-slate-800 text-slate-400 uppercase text-[11px]">
+                                <th class="py-3 px-3">Mã Rút</th>
+                                <th class="py-3 px-3">Số Tiền Rút</th>
+                                <th class="py-3 px-3">Ngân Hàng Nhận</th>
+                                <th class="py-3 px-3">Thời Gian</th>
+                                <th class="py-3 px-3">Trạng Thái</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userWithdrawHistoryBody" class="divide-y divide-slate-800/70"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========================================================
+             TAB 5: LỊCH SỬ ĐƠN HÀNG ĐÃ MUA BẰNG SỐ DƯ
+             ========================================================= -->
+        <div id="sectionOrders" class="hidden space-y-6 fade-in">
+            <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+                <div class="border-b border-slate-800 pb-4 flex items-center justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Tài khoản đã mua</span>
+                        <h3 class="text-lg sm:text-xl font-bold text-white">Lịch Sử Mua ID Apple & iCloud VIP</h3>
+                    </div>
+                    <button onclick="switchMainTab('vip')" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold">
+                        <i class="fa-solid fa-cart-plus mr-1"></i> Mua Thêm Gói
+                    </button>
+                </div>
+                <div id="userOrdersList" class="space-y-3"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/80 py-6 mt-10">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+            <div class="text-center sm:text-left space-y-1">
+                <p class="font-bold text-slate-200" id="footerShopName">SHOP ID APPLE & ICLOUD VIP</p>
+                <p>Hệ thống cung cấp tài khoản iCloud & ID Apple tải ứng dụng bản quyền uy tín 24/7.</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-2.5">
+                <a id="footerPhoneLink" href="tel:0354119216" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-200 flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-phone text-emerald-400"></i> <span id="footerPhoneText">0354.119.216</span>
+                </a>
+                <a id="footerZaloLink" href="https://zalo.me/0354119216" target="_blank" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-200 flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-comment text-blue-400"></i> Zalo Admin
+                </a>
+                <a id="footerMailLink" href="mailto:hcacem75@gmail.com" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-200 flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-envelope text-rose-400"></i> <span id="footerEmailText">hcacem75@gmail.com</span>
+                </a>
+                <button onclick="openAdminModal()" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-400 hover:text-white transition">
+                    <i class="fa-solid fa-lock"></i> Admin
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         MODAL 1: POPUP THÔNG BÁO KHI MỚI VÀO TRANG
+         ========================================================= -->
+    <div id="welcomeModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="glass-card border-slate-700 rounded-2xl max-w-md w-full p-6 space-y-4 shadow-2xl fade-in">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <h3 class="font-bold text-white text-base">Thông Báo Hệ Thống</h3>
+                </div>
+                <button onclick="closeWelcomeModal()" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="welcomeNoticeText" class="text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-900/80 p-4 rounded-xl border border-slate-800"></div>
+            <div class="grid grid-cols-2 gap-2.5">
+                <button onclick="closeWelcomeModal(); openAuthModal('register')" class="py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition">
+                    <i class="fa-solid fa-user-plus"></i> Đăng Ký Thành Viên
+                </button>
+                <button onclick="closeWelcomeModal(); switchMainTab('vip')" class="py-2.5 px-3 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-400 border border-amber-500/40 font-semibold text-xs flex items-center justify-center gap-1.5 transition">
+                    <i class="fa-solid fa-crown"></i> Xem Bảng Giá
+                </button>
+            </div>
+            <button onclick="closeWelcomeModal(true)" class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition">
+                Đã Hiểu & Đóng Thông Báo
+            </button>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         MODAL 2: ĐĂNG KÝ & ĐĂNG NHẬP THÀNH VIÊN
+         ========================================================= -->
+    <div id="authModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="glass-card border-slate-700 rounded-2xl max-w-md w-full p-5 sm:p-6 space-y-4 shadow-2xl fade-in my-auto">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div class="flex gap-2">
+                    <button id="authTabLoginBtn" onclick="switchAuthMode('login')" class="px-4 py-1.5 rounded-xl bg-blue-600 text-white font-bold text-xs transition">Đăng Nhập</button>
+                    <button id="authTabRegisterBtn" onclick="switchAuthMode('register')" class="px-4 py-1.5 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs transition">Đăng Ký Mới</button>
+                </div>
+                <button onclick="closeAuthModal()" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Form Đăng Nhập -->
+            <div id="loginFormBox" class="space-y-3.5">
+                <div>
+                    <label class="block text-xs text-slate-300 font-semibold mb-1">Số điện thoại đăng nhập:</label>
+                    <input type="tel" id="loginPhoneInput" placeholder="Nhập SĐT đã đăng ký..." class="w-full px-3.5 py-3 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:border-blue-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs text-slate-300 font-semibold mb-1">Mật khẩu:</label>
+                    <input type="password" id="loginPassInput" placeholder="Nhập mật khẩu..." onkeydown="if(event.key==='Enter') handleUserLogin()" class="w-full px-3.5 py-3 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:border-blue-500 focus:outline-none">
+                </div>
+                <button onclick="handleUserLogin()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm transition shadow-lg shadow-blue-600/20">
+                    <i class="fa-solid fa-right-to-bracket mr-1"></i> Đăng Nhập Ngay
+                </button>
+                <p class="text-center text-xs text-slate-400">
+                    Chưa có tài khoản? <button type="button" onclick="switchAuthMode('register')" class="text-blue-400 font-bold hover:underline">Đăng ký miễn phí</button>
+                </p>
+            </div>
+
+            <!-- Form Đăng Ký -->
+            <div id="registerFormBox" class="hidden space-y-3">
+                <div>
+                    <label class="block text-xs text-slate-300 font-semibold mb-1">Họ và tên của bạn: <span class="text-red-400">*</span></label>
+                    <input type="text" id="regNameInput" placeholder="VD: Nguyễn Văn Nam" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:border-blue-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs text-slate-300 font-semibold mb-1">Số điện thoại (Dùng đăng nhập): <span class="text-red-400">*</span></label>
+                    <input type="tel" id="regPhoneInput" placeholder="VD: 0987654321" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:border-blue-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs text-slate-300 font-semibold mb-1">Mật khẩu tài khoản: <span class="text-red-400">*</span></label>
+                    <input type="password" id="regPassInput" placeholder="Tạo mật khẩu từ 4 ký tự..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:border-blue-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs text-slate-300 font-semibold mb-1">Mã giới thiệu (Tùy chọn):</label>
+                    <input type="text" id="regRefCodeInput" placeholder="Nhập mã người giới thiệu (nếu có)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-amber-300 font-mono uppercase focus:border-amber-500 focus:outline-none">
+                </div>
+                <button onclick="handleUserRegister()" class="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold text-sm transition shadow-lg shadow-blue-600/20">
+                    <i class="fa-solid fa-user-plus mr-1"></i> Hoàn Tất Đăng Ký
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         MODAL 3: MUA GÓI (THANH TOÁN BẰNG SỐ DƯ HOẶC QUÉT QR MOMO)
+         ========================================================= -->
+    <div id="paymentModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="glass-card border-slate-700 rounded-2xl max-w-md w-full p-5 sm:p-6 space-y-4 shadow-2xl fade-in my-auto">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                <div>
+                    <h3 class="font-bold text-white text-base">Thanh Toán Mua Gói Dịch Vụ</h3>
+                    <p id="payPackageTitle" class="text-xs text-amber-400 font-bold">Gói VIP</p>
+                </div>
+                <button onclick="closePaymentModal()" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Phương thức 1: Mua nhanh bằng Số Dư Web -->
+            <div class="rounded-2xl bg-emerald-950/40 border border-emerald-500/40 p-4 space-y-2.5">
+                <div class="flex items-center justify-between text-xs">
+                    <span class="font-bold text-emerald-300"><i class="fa-solid fa-bolt mr-1"></i> Thanh toán bằng Số Dư Web (Nhận ID ngay)</span>
+                    <span id="modalUserBalDisplay" class="font-extrabold text-white">0đ</span>
+                </div>
+                <button onclick="purchasePackageWithBalance()" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs sm:text-sm transition shadow-lg shadow-emerald-600/20">
+                    Thanh Toán Ngay (<span id="modalPayBtnPrice">0đ</span>)
+                </button>
+            </div>
+
+            <div class="relative flex items-center justify-center text-[11px] text-slate-500">
+                <span class="px-2 bg-[#111827] z-10">HOẶC QUÉT QR CHUYỂN KHOẢN TRỰC TIẾP</span>
+                <div class="absolute inset-x-0 h-px bg-slate-800"></div>
+            </div>
+
+            <!-- QR Image Container -->
+            <div class="bg-gradient-to-b from-pink-50 to-white rounded-2xl p-3.5 flex flex-col items-center justify-center space-y-1.5 border border-pink-200">
+                <div class="flex items-center justify-center gap-2.5 text-[10px] font-extrabold">
+                    <span class="px-2 py-0.5 rounded bg-pink-600 text-white">momo</span>
+                    <span class="text-red-600">VIETQR</span>
+                    <span class="text-blue-700 italic">napas 247</span>
+                </div>
+                <img id="qrCodeImg" src="" alt="Mã QR Chuyển Khoản MoMo" class="w-48 h-48 object-contain rounded-lg bg-white p-1" onerror="this.src='https://placehold.co/300x300/ffffff/be185d?text=MOMO+DINH+BAO+TRUNG'">
+            </div>
+
+            <!-- Thông tin chuyển khoản chi tiết -->
+            <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 space-y-2 text-xs">
+                <div class="flex items-center justify-between">
+                    <span class="text-slate-400">Người nhận:</span>
+                    <span id="payAccountHolder" class="font-bold text-white uppercase">DINH BAO TRUNG</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                    <span class="text-slate-400 shrink-0">STK / MoMo:</span>
+                    <div class="flex items-center gap-1.5 min-w-0">
+                        <span id="payAccountNumber" class="font-mono font-bold text-cyan-400 text-xs truncate">PSP2621315300000068</span>
+                        <button onclick="copyTextById('payAccountNumber', 'Đã sao chép STK!')" class="shrink-0 px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 text-[11px]">Copy</button>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-slate-400">Số tiền:</span>
+                    <span id="payAmountText" class="font-bold text-amber-400 text-sm">30.000đ</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                    <span class="text-slate-400 shrink-0">Nội dung CK:</span>
+                    <div class="flex items-center gap-1.5 min-w-0">
+                        <span id="payTransferNote" class="font-bold text-emerald-400 truncate">MUA ID VIP</span>
+                        <button onclick="copyTextById('payTransferNote', 'Đã sao chép Nội dung CK!')" class="shrink-0 px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 text-[11px]">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2">
+                <a id="payZaloConfirmBtn" href="https://zalo.me/0354119216" target="_blank" class="py-2.5 px-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                    <i class="fa-solid fa-paper-plane"></i> Zalo
+                </a>
+                <a id="payCallConfirmBtn" href="tel:0354119216" class="py-2.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                    <i class="fa-solid fa-phone"></i> Gọi
+                </a>
+                <a id="payMailConfirmBtn" href="mailto:hcacem75@gmail.com" class="py-2.5 px-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+                    <i class="fa-solid fa-envelope"></i> Gmail
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         MODAL 4: ĐĂNG NHẬP & BẢNG ĐIỀU KHIỂN ADMIN (MẬT KHẨU: @@123)
+         ========================================================= -->
+    <div id="adminModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-2 sm:p-4 overflow-y-auto">
+        <div class="glass-card border-slate-700 rounded-2xl max-w-5xl w-full p-4 sm:p-6 shadow-2xl fade-in my-auto max-h-[94vh] overflow-y-auto">
+            
+            <!-- Màn hình đăng nhập Admin -->
+            <div id="adminLoginView" class="max-w-sm mx-auto py-6 space-y-4">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-shield-halved text-blue-400"></i> Đăng Nhập Quản Trị
+                    </h3>
+                    <button onclick="closeAdminModal()" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <p class="text-xs text-slate-400">Nhập mật khẩu quản trị viên để duyệt nạp tiền, duyệt rút hoa hồng, xem thông tin thành viên và quản lý kho ID.</p>
+                <div class="space-y-3">
+                    <input type="password" id="adminPasswordInput" placeholder="Nhập mật khẩu Admin..." onkeydown="if(event.key==='Enter') handleAdminLogin()" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-blue-500">
+                    <button onclick="handleAdminLogin()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm transition">
+                        Đăng Nhập Bảng Điều Khiển
+                    </button>
+                </div>
+            </div>
+
+            <!-- Giao diện Dashboard Admin -->
+            <div id="adminDashboardView" class="hidden space-y-5">
+                <!-- Header Admin -->
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center">
+                            <i class="fa-solid fa-sliders"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base">Bảng Điều Khiển Quản Trị Hệ Thống</h3>
+                            <p class="text-[11px] text-emerald-400">Quản lý Thành Viên • Duyệt Nạp Tiền • Duyệt Rút Hoa Hồng • Kho ID</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="exportSingleHtmlFile()" class="px-3 py-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-400 border border-emerald-500/40 text-xs font-semibold transition">
+                            <i class="fa-solid fa-download mr-1"></i> Xuất File HTML
+                        </button>
+                        <button onclick="closeAdminModal()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold">
+                            Đóng
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Admin Navigation Tabs (5 Tabs) -->
+                <div class="flex flex-wrap gap-1.5 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800">
+                    <button onclick="switchAdminTab('users')" id="admTabBtnUsers" class="px-3 py-2 rounded-lg bg-blue-600 text-white font-bold text-xs transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-users"></i> Thành Viên (<span id="admCountUsers">0</span>)
+                    </button>
+                    <button onclick="switchAdminTab('deposits')" id="admTabBtnDeposits" class="px-3 py-2 rounded-lg text-slate-400 hover:text-white font-bold text-xs transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-wallet text-emerald-400"></i> Duyệt Nạp (<span id="admCountPendingDep" class="text-amber-400">0</span>)
+                    </button>
+                    <button onclick="switchAdminTab('withdraws')" id="admTabBtnWithdraws" class="px-3 py-2 rounded-lg text-slate-400 hover:text-white font-bold text-xs transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-money-bill-transfer text-pink-400"></i> Duyệt Rút (<span id="admCountPendingWith" class="text-amber-400">0</span>)
+                    </button>
+                    <button onclick="switchAdminTab('accounts')" id="admTabBtnAccounts" class="px-3 py-2 rounded-lg text-slate-400 hover:text-white font-bold text-xs transition flex items-center gap-1.5">
+                        <i class="fa-brands fa-apple"></i> Kho ID & Gói VIP
+                    </button>
+                    <button onclick="switchAdminTab('settings')" id="admTabBtnSettings" class="px-3 py-2 rounded-lg text-slate-400 hover:text-white font-bold text-xs transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-qrcode"></i> Cấu Hình QR & Hoa Hồng
+                    </button>
+                </div>
+
+                <!-- ADMIN TAB 1: DANH SÁCH THÀNH VIÊN ĐĂNG KÝ (HIỆN RÕ SĐT, STK, TÊN TK, SỐ LẦN NẠP) -->
+                <div id="admTabUsers" class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h4 class="font-bold text-xs uppercase tracking-wider text-blue-400">Danh Sách Người Đăng Ký & Hồ Sơ Ngân Hàng</h4>
+                        <input type="text" id="adminSearchUserInput" oninput="renderAdminUsersTable()" placeholder="Tìm theo SĐT hoặc tên..." class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:border-blue-500 focus:outline-none">
+                    </div>
+                    <div class="overflow-x-auto bg-slate-900/70 border border-slate-800 rounded-xl">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead>
+                                <tr class="border-b border-slate-800 bg-slate-950/60 text-slate-400 uppercase text-[10px]">
+                                    <th class="py-3 px-3">Thành Viên / SĐT</th>
+                                    <th class="py-3 px-3">Mã GT / Người GT</th>
+                                    <th class="py-3 px-3">Số Dư / Hoa Hồng</th>
+                                    <th class="py-3 px-3">Số Lần Nạp / Tổng Nạp</th>
+                                    <th class="py-3 px-3">Ngân Hàng / STK / Tên TK</th>
+                                    <th class="py-3 px-3 text-right">Thao Tác</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminUsersTableBody" class="divide-y divide-slate-800/80">
+                                <!-- Render bằng JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- ADMIN TAB 2: DUYỆT NẠP TIỀN THỦ CÔNG -->
+                <div id="admTabDeposits" class="hidden space-y-4">
+                    <div class="bg-emerald-950/30 border border-emerald-500/30 rounded-xl p-3 text-xs text-emerald-200">
+                        <i class="fa-solid fa-circle-check text-emerald-400 mr-1"></i> Bấm <strong>Phê Duyệt</strong> sẽ cộng tiền vào số dư thành viên, tăng <strong>Số lần nạp</strong> và tự động cộng <strong>% hoa hồng</strong> cho người giới thiệu (nếu có).
+                    </div>
+                    <div class="overflow-x-auto bg-slate-900/70 border border-slate-800 rounded-xl">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead>
+                                <tr class="border-b border-slate-800 bg-slate-950/60 text-slate-400 uppercase text-[10px]">
+                                    <th class="py-3 px-3">Mã Lệnh / Thời Gian</th>
+                                    <th class="py-3 px-3">Người Nạp (SĐT)</th>
+                                    <th class="py-3 px-3">Số Tiền Nạp</th>
+                                    <th class="py-3 px-3">Nội Dung CK</th>
+                                    <th class="py-3 px-3">Trạng Thái</th>
+                                    <th class="py-3 px-3 text-right">Phê Duyệt</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminDepositsTableBody" class="divide-y divide-slate-800/80"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- ADMIN TAB 3: DUYỆT RÚT TIỀN HOA HỒNG -->
+                <div id="admTabWithdraws" class="hidden space-y-4">
+                    <div class="overflow-x-auto bg-slate-900/70 border border-slate-800 rounded-xl">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead>
+                                <tr class="border-b border-slate-800 bg-slate-950/60 text-slate-400 uppercase text-[10px]">
+                                    <th class="py-3 px-3">Mã Rút / Thời Gian</th>
+                                    <th class="py-3 px-3">Thành Viên (SĐT)</th>
+                                    <th class="py-3 px-3">Số Tiền Rút</th>
+                                    <th class="py-3 px-3">Ngân Hàng / STK / Tên TK</th>
+                                    <th class="py-3 px-3">Trạng Thái</th>
+                                    <th class="py-3 px-3 text-right">Xử Lý</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminWithdrawsTableBody" class="divide-y divide-slate-800/80"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- ADMIN TAB 4: QUẢN LÝ KHO ID APPLE & GÓI VIP -->
+                <div id="admTabAccounts" class="hidden space-y-5">
+                    <!-- Quản lý Tài khoản ID Apple -->
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 space-y-3">
+                        <h4 class="font-bold text-xs uppercase tracking-wider text-blue-400">Thêm Tài Khoản ID Apple Mới Vào Kho</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <input type="text" id="newAccEmail" placeholder="Email ID Apple (vd: vip1@icloud.com)" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:border-blue-500 focus:outline-none">
+                            <input type="text" id="newAccPass" placeholder="Mật khẩu ID (vd: Shadow@2026)" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:border-blue-500 focus:outline-none">
+                            <input type="text" id="newAccApps" placeholder="App có sẵn (vd: Shadowrocket, Locket Gold)" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:border-blue-500 focus:outline-none">
+                            <select id="newAccStatus" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white focus:border-blue-500 focus:outline-none">
+                                <option value="active">Sẵn hàng (Xanh)</option>
+                                <option value="maintenance">Đang bảo trì (Vàng)</option>
+                            </select>
+                        </div>
+                        <button onclick="adminAddAccount()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs transition">
+                            <i class="fa-solid fa-plus mr-1"></i> Thêm Tài Khoản
+                        </button>
+                        <div id="adminAccountsList" class="space-y-2 pt-2"></div>
+                    </div>
+
+                    <!-- Quản lý Gói Bán VIP -->
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 space-y-3">
+                        <h4 class="font-bold text-xs uppercase tracking-wider text-amber-400">Thêm Gói Bán / Thuê ID VIP</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <input type="text" id="newVipName" placeholder="Tên gói (vd: Gói 1 Tháng VIP)" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                            <input type="number" id="newVipPrice" placeholder="Giá tiền VNĐ (vd: 30000)" class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                            <input type="text" id="newVipDesc" placeholder="Mô tả quyền lợi..." class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                        </div>
+                        <button onclick="adminAddVipPackage()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition">
+                            <i class="fa-solid fa-plus mr-1"></i> Thêm Gói VIP
+                        </button>
+                        <div id="adminVipList" class="space-y-2 pt-2"></div>
+                    </div>
+                </div>
+
+                <!-- ADMIN TAB 5: CÀI ĐẶT QR, SĐT, TỶ LỆ HOA HỒNG -->
+                <div id="admTabSettings" class="hidden space-y-4">
+                    <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 space-y-4">
+                        <h4 class="font-bold text-xs uppercase tracking-wider text-amber-400">Thông Tin Shop & Tỷ Lệ Hoa Hồng Giới Thiệu</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+                            <div>
+                                <label class="block text-[11px] text-slate-400 mb-1">Tên Thương Hiệu / Shop</label>
+                                <input type="text" id="cfgShopName" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] text-slate-400 mb-1">Số Điện Thoại & Zalo</label>
+                                <input type="text" id="cfgPhone" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] text-slate-400 mb-1">Gmail Hỗ Trợ</label>
+                                <input type="email" id="cfgEmail" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] text-slate-400 mb-1">% Hoa Hồng Giới Thiệu</label>
+                                <input type="number" id="cfgCommRate" min="1" max="90" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-amber-400 font-bold">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-slate-400 mb-1">Nội dung Popup Thông Báo trang chủ</label>
+                            <textarea id="cfgNotice" rows="2" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white"></textarea>
+                        </div>
+
+                        <h4 class="font-bold text-xs uppercase tracking-wider text-emerald-400 pt-2 border-t border-slate-800">Cấu Hình Mã QR Nhận Tiền (MoMo / VietQR)</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-[11px] text-slate-400 mb-1">Ngân hàng / Ví (VietQR)</label>
+                                <select id="cfgBankId" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                                    <option value="MOMO">MoMo (VietQR / Napas 247)</option>
+                                    <option value="MB">MB Bank (Quân Đội)</option>
+                                    <option value="VCB">Vietcombank</option>
+                                    <option value="TCB">Techcombank</option>
+                                    <option value="BIDV">BIDV</option>
+                                    <option value="ICB">VietinBank</option>
+                                    <option value="ACB">ACB</option>
+                                    <option value="TPB">TPBank</option>
+                                    <option value="VPB">VPBank</option>
+                                    <option value="AGR">Agribank</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] text-slate-400 mb-1">Số Tài Khoản / Mã Nhận Tiền</label>
+                                <input type="text" id="cfgAccountNo" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] text-slate-400 mb-1">Tên Chủ Tài Khoản (Không dấu)</label>
+                                <input type="text" id="cfgAccountName" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white uppercase">
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3 space-y-2">
+                            <label class="block text-[11px] text-slate-300 font-semibold">
+                                Tùy chọn: Dán Link Ảnh QR Cá Nhân hoặc Tải Ảnh QR từ máy:
+                            </label>
+                            <div class="flex flex-col sm:flex-row gap-2">
+                                <input type="text" id="cfgCustomQrUrl" placeholder="Để trống để tự tạo VietQR chuẩn, hoặc dán URL ảnh QR..." class="flex-1 px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white">
+                                <label class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 cursor-pointer text-center shrink-0">
+                                    <i class="fa-solid fa-image mr-1"></i> Chọn Ảnh QR
+                                    <input type="file" accept="image/*" onchange="handleQrFileUpload(event)" class="hidden">
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pt-2 border-t border-slate-800">
+                            <label class="block text-[11px] text-slate-400 mb-1">Đổi Mật Khẩu Admin (Để trống nếu giữ nguyên)</label>
+                            <input type="text" id="cfgNewAdminPass" placeholder="Nhập mật khẩu mới..." class="w-full sm:w-64 px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+                        </div>
+
+                        <button onclick="saveAdminSettings()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition shadow-lg shadow-emerald-600/20">
+                            <i class="fa-solid fa-floppy-disk mr-1"></i> Lưu Toàn Bộ Cài Đặt
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. DỮ LIỆU MẶC ĐỊNH & LƯU TRỮ LOCALSTORAGE
+        // ==========================================
+        const STORAGE_KEY = 'id_apple_shop_full_v4';
+        const SESSION_USER_KEY = 'id_apple_logged_in_phone';
+
+        // Khóa vĩnh viễn mọi thao tác zoom ra / zoom vào (cảm ứng, double-tap, Ctrl/Cmd + cuộn/phím)
+        function enforceNoZoom() {
+            const vp = document.querySelector('meta[name="viewport"]');
+            if (vp) {
+                vp.setAttribute('content', 'width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover');
+            }
+            document.documentElement.style.zoom = '1';
+            document.body.style.zoom = '1';
+            const mainEl = document.querySelector('main');
+            if (mainEl) {
+                mainEl.style.zoom = '1';
+                mainEl.style.transform = 'none';
+            }
+        }
+
+        function installZoomBlockers() {
+            enforceNoZoom();
+
+            // Chặn zoom bằng Ctrl / Cmd + con lăn chuột
+            window.addEventListener('wheel', function(e) {
+                if (e.ctrlKey || e.metaKey) {
+                    e.preventDefault();
+                    enforceNoZoom();
+                }
+            }, { passive: false });
+
+            // Chặn phím tắt zoom: Ctrl/Cmd + (+, -, =, 0, NumpadAdd, NumpadSubtract)
+            window.addEventListener('keydown', function(e) {
+                if (e.ctrlKey || e.metaKey) {
+                    const blockedKeys = ['+', '-', '=', '0', 'Add', 'Subtract'];
+                    if (blockedKeys.includes(e.key) || e.keyCode === 187 || e.keyCode === 189 || e.keyCode === 48 || e.keyCode === 96 || e.keyCode === 107 || e.keyCode === 109) {
+                        e.preventDefault();
+                        enforceNoZoom();
+                    }
+                }
+            }, { passive: false });
+
+            // Chặn pinch-to-zoom nhiều ngón tay trên thiết bị cảm ứng
+            document.addEventListener('touchstart', function(e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                    enforceNoZoom();
+                }
+            }, { passive: false });
+
+            document.addEventListener('touchmove', function(e) {
+                if (e.touches && e.touches.length > 1) {
+                    e.preventDefault();
+                    enforceNoZoom();
+                }
+            }, { passive: false });
+
+            // Chặn double-tap-to-zoom trên mobile
+            let lastTouchEndTime = 0;
+            document.addEventListener('touchend', function(e) {
+                const now = Date.now();
+                if (now - lastTouchEndTime <= 300) {
+                    e.preventDefault();
+                    enforceNoZoom();
+                }
+                lastTouchEndTime = now;
+            }, { passive: false });
+
+            // Chặn gesture events trên Safari/iOS
+            ['gesturestart', 'gesturechange', 'gestureend'].forEach(function(evtName) {
+                document.addEventListener(evtName, function(e) {
+                    e.preventDefault();
+                    enforceNoZoom();
+                }, { passive: false });
+            });
+
+            // Reset về 100% nếu trình duyệt thay đổi kích thước/zoom
+            window.addEventListener('resize', enforceNoZoom);
+        }
+
+        const defaultState = {
+            settings: {
+                shopName: 'SHOP ID APPLE & ICLOUD VIP',
+                phone: '0354119216',
+                email: 'hcacem75@gmail.com',
+                notice: 'Chào mừng bạn đến với Shop ID Apple & iCloud VIP! Đăng ký tài khoản để nạp tiền mua ID tự động hoặc chia sẻ link giới thiệu nhận 20% hoa hồng rút về ngân hàng.',
+                bankId: 'MOMO',
+                accountNo: 'PSP2621315300000068',
+                accountName: 'DINH BAO TRUNG',
+                customQrUrl: '',
+                adminPass: '@@123',
+                commissionRate: 20
+            },
+            accounts: [
+                {
+                    id: 1,
+                    email: 'shadow.vip01@icloud.com',
+                    pass: 'Vip@Shadow2026',
+                    apps: 'Shadowrocket, Locket Gold, Wink (Gói Thuê / Mua)',
+                    status: 'active',
+                    updatedAt: 'Sẵn hàng'
+                },
+                {
+                    id: 2,
+                    email: 'icloud.full02@icloud.com',
+                    pass: 'IcloudVip#8899',
+                    apps: 'iCloud 200GB + Full Game Minecraft, GTA San Andreas',
+                    status: 'active',
+                    updatedAt: 'Sẵn hàng'
+                },
+                {
+                    id: 3,
+                    email: 'pro.edit03@icloud.com',
+                    pass: 'CapcutPro@1122',
+                    apps: 'CapCut Pro, Goodnotes 6, Procreate',
+                    status: 'active',
+                    updatedAt: 'Sẵn hàng'
+                }
+            ],
+            vipPackages: [
+                {
+                    id: 101,
+                    name: 'Gói Tải Shadowrocket Lẻ (24H)',
+                    price: 20000,
+                    desc: 'Cấp ID Apple riêng tải Shadowrocket, Locket Gold, Wink... Bảo hành đăng nhập App Store thành công.'
+                },
+                {
+                    id: 102,
+                    name: 'Gói Thuê ID Full App & Game (1 Tháng)',
+                    price: 50000,
+                    desc: 'Tài khoản ID Apple & iCloud VIP dùng riêng, cập nhật app/game mới liên tục, bảo hành 1 đổi 1 suốt 30 ngày.'
+                },
+                {
+                    id: 103,
+                    name: 'Gói Full App Bản Quyền Vĩnh Viễn',
+                    price: 120000,
+                    desc: 'Sở hữu trọn đời kho 200+ ứng dụng & game bản quyền iOS + hỗ trợ cài đặt qua Zalo 0354119216 1-1.'
+                }
+            ],
+            users: [
+                {
+                    id: 1001,
+                    fullName: 'Trần Minh Quân',
+                    phone: '0912345678',
+                    password: '123456',
+                    refCode: 'REF0912345678',
+                    referredBy: '',
+                    balance: 50000,
+                    commissionBalance: 120000,
+                    totalCommissionEarned: 120000,
+                    depositCount: 2,
+                    totalDeposited: 150000,
+                    bankName: 'MB Bank (MB)',
+                    bankAccountNo: '091234567899',
+                    bankAccountHolder: 'TRAN MINH QUAN',
+                    createdAt: '24/11/2026 14:20'
+                },
+                {
+                    id: 1002,
+                    fullName: 'Lê Hoàng Phúc',
+                    phone: '0988777666',
+                    password: '123456',
+                    refCode: 'REF0988777666',
+                    referredBy: 'REF0912345678',
+                    balance: 20000,
+                    commissionBalance: 0,
+                    totalCommissionEarned: 0,
+                    depositCount: 1,
+                    totalDeposited: 100000,
+                    bankName: 'Vietcombank (VCB)',
+                    bankAccountNo: '1029384756',
+                    bankAccountHolder: 'LE HOANG PHUC',
+                    createdAt: '25/11/2026 09:15'
+                }
+            ],
+            deposits: [
+                {
+                    id: 'NAP849201',
+                    userPhone: '0988777666',
+                    userName: 'Lê Hoàng Phúc',
+                    amount: 50000,
+                    transferNote: 'NAP 0988777666 NAP849201',
+                    status: 'pending',
+                    createdAt: '25/11/2026 19:30'
+                },
+                {
+                    id: 'NAP731044',
+                    userPhone: '0912345678',
+                    userName: 'Trần Minh Quân',
+                    amount: 100000,
+                    transferNote: 'NAP 0912345678 NAP731044',
+                    status: 'approved',
+                    createdAt: '24/11/2026 15:05'
+                }
+            ],
+            withdraws: [
+                {
+                    id: 'RUT502911',
+                    userPhone: '0912345678',
+                    userName: 'Trần Minh Quân',
+                    amount: 100000,
+                    bankName: 'MB Bank (MB)',
+                    bankAccountNo: '091234567899',
+                    bankAccountHolder: 'TRAN MINH QUAN',
+                    status: 'pending',
+                    createdAt: '25/11/2026 19:40'
+                }
+            ],
+            orders: []
+        };
+
+        let appData = loadAppData();
+        let currentSelectedPackage = null;
+
+        function loadAppData() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    return {
+                        settings: { ...defaultState.settings, ...(parsed.settings || {}) },
+                        accounts: Array.isArray(parsed.accounts) ? parsed.accounts : defaultState.accounts,
+                        vipPackages: Array.isArray(parsed.vipPackages) ? parsed.vipPackages : defaultState.vipPackages,
+                        users: Array.isArray(parsed.users) ? parsed.users : defaultState.users,
+                        deposits: Array.isArray(parsed.deposits) ? parsed.deposits : defaultState.deposits,
+                        withdraws: Array.isArray(parsed.withdraws) ? parsed.withdraws : defaultState.withdraws,
+                        orders: Array.isArray(parsed.orders) ? parsed.orders : defaultState.orders
+                    };
+                }
+            } catch (e) {
+                console.error('Lỗi đọc localStorage:', e);
+            }
+            return JSON.parse(JSON.stringify(defaultState));
+        }
+
+        function saveAppData() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+                applySettingsToUI();
+                updateUserUI();
+            } catch (e) {
+                showToast('Không thể lưu dữ liệu trình duyệt!', 'error');
+            }
+        }
+
+        function getCurrentUser() {
+            const phone = localStorage.getItem(SESSION_USER_KEY);
+            if (!phone) return null;
+            return appData.users.find(u => u.phone === phone) || null;
+        }
+
+        // Kích hoạt hiệu ứng nhấp nháy nổi bật cho số dư trên thanh điều hướng
+        function triggerCornerBalanceHighlight() {
+            const pill = document.getElementById('headerBalancePill');
+            if (!pill) return;
+            pill.classList.remove('balance-flash');
+            void pill.offsetWidth;
+            pill.classList.add('balance-flash');
+        }
+
+        // ==========================================
+        // 2. TIỆN ÍCH THÔNG BÁO (TOAST) & COPY CLIPBOARD
+        // ==========================================
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            const colors = {
+                success: 'bg-emerald-950/95 border-emerald-500/70 text-emerald-200',
+                error: 'bg-red-950/95 border-red-500/70 text-red-200',
+                warning: 'bg-amber-950/95 border-amber-500/70 text-amber-200',
+                info: 'bg-slate-900/95 border-blue-500/70 text-blue-200'
+            };
+            const icons = {
+                success: 'fa-circle-check text-emerald-400',
+                error: 'fa-circle-xmark text-red-400',
+                warning: 'fa-triangle-exclamation text-amber-400',
+                info: 'fa-circle-info text-blue-400'
+            };
+
+            toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-xl border shadow-xl text-xs sm:text-sm font-medium fade-in ${colors[type] || colors.info}`;
+            toast.innerHTML = `
+                <i class="fa-solid ${icons[type] || icons.info} text-base shrink-0"></i>
+                <span class="flex-1">${message}</span>
+            `;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateX(16px)';
+                toast.style.transition = 'all 0.25s ease';
+                setTimeout(() => toast.remove(), 250);
+            }, 3400);
+        }
+
+        function copyToClipboard(text, successMsg = 'Đã sao chép!') {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            tempInput.style.position = 'fixed';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(successMsg, 'success');
+            } catch (err) {
+                showToast('Không thể sao chép tự động, vui lòng bôi đen copy!', 'warning');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function copyTextById(elementId, successMsg) {
+            const el = document.getElementById(elementId);
+            if (el) copyToClipboard(el.innerText.trim(), successMsg);
+        }
+
+        function copyPhoneDirect() {
+            const cleanPhone = (appData.settings.phone || '0354119216').replace(/\D/g, '');
+            copyToClipboard(cleanPhone, `Đã sao chép SĐT: ${cleanPhone}`);
+        }
+
+        function copyEmailDirect() {
+            const mail = (appData.settings.email || 'hcacem75@gmail.com').trim();
+            copyToClipboard(mail, `Đã sao chép Gmail: ${mail}`);
+        }
+
+        function getNowFormatted() {
+            const now = new Date();
+            const pad = n => String(n).padStart(2, '0');
+            return `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+        }
+
+        // ==========================================
+        // 3. ĐĂNG KÝ & ĐĂNG NHẬP THÀNH VIÊN
+        // ==========================================
+        function openAuthModal(mode = 'login') {
+            const modal = document.getElementById('authModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            switchAuthMode(mode);
+        }
+
+        function closeAuthModal() {
+            const modal = document.getElementById('authModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function switchAuthMode(mode) {
+            const loginBox = document.getElementById('loginFormBox');
+            const regBox = document.getElementById('registerFormBox');
+            const loginBtn = document.getElementById('authTabLoginBtn');
+            const regBtn = document.getElementById('authTabRegisterBtn');
+
+            if (mode === 'login') {
+                loginBox.classList.remove('hidden');
+                regBox.classList.add('hidden');
+                loginBtn.className = 'px-4 py-1.5 rounded-xl bg-blue-600 text-white font-bold text-xs transition';
+                regBtn.className = 'px-4 py-1.5 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs transition';
+            } else {
+                loginBox.classList.add('hidden');
+                regBox.classList.remove('hidden');
+                regBtn.className = 'px-4 py-1.5 rounded-xl bg-blue-600 text-white font-bold text-xs transition';
+                loginBtn.className = 'px-4 py-1.5 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs transition';
+
+                // Tự điền mã giới thiệu từ URL nếu có
+                const urlParams = new URLSearchParams(window.location.search);
+                const refFromUrl = urlParams.get('ref');
+                if (refFromUrl && !document.getElementById('regRefCodeInput').value) {
+                    document.getElementById('regRefCodeInput').value = refFromUrl.toUpperCase();
+                }
+            }
+        }
+
+        function handleUserRegister() {
+            const fullName = document.getElementById('regNameInput').value.trim();
+            const phone = document.getElementById('regPhoneInput').value.replace(/\D/g, '');
+            const password = document.getElementById('regPassInput').value.trim();
+            const refInput = document.getElementById('regRefCodeInput').value.trim().toUpperCase();
+
+            if (!fullName || fullName.length < 2) {
+                showToast('Vui lòng nhập đầy đủ Họ và Tên!', 'warning');
+                return;
+            }
+            if (!phone || phone.length < 9 || phone.length > 11) {
+                showToast('Số điện thoại không hợp lệ (9-11 số)!', 'warning');
+                return;
+            }
+            if (!password || password.length < 4) {
+                showToast('Mật khẩu phải có ít nhất 4 ký tự!', 'warning');
+                return;
+            }
+            if (appData.users.some(u => u.phone === phone)) {
+                showToast('Số điện thoại này đã được đăng ký! Vui lòng đăng nhập.', 'error');
+                return;
+            }
+
+            let validReferrerCode = '';
+            if (refInput) {
+                const referrer = appData.users.find(u => u.refCode === refInput);
+                if (!referrer) {
+                    showToast('Mã giới thiệu không tồn tại! Hãy kiểm tra lại hoặc để trống.', 'warning');
+                    return;
+                }
+                validReferrerCode = referrer.refCode;
+            }
+
+            const newUser = {
+                id: Date.now(),
+                fullName,
+                phone,
+                password,
+                refCode: 'REF' + phone,
+                referredBy: validReferrerCode,
+                balance: 0,
+                commissionBalance: 0,
+                totalCommissionEarned: 0,
+                depositCount: 0,
+                totalDeposited: 0,
+                bankName: '',
+                bankAccountNo: '',
+                bankAccountHolder: '',
+                createdAt: getNowFormatted()
+            };
+
+            appData.users.unshift(newUser);
+            localStorage.setItem(SESSION_USER_KEY, newUser.phone);
+            saveAppData();
+            closeAuthModal();
+            showToast(`Đăng ký thành công! Chào mừng ${fullName}.`, 'success');
+        }
+
+        function handleUserLogin() {
+            const phone = document.getElementById('loginPhoneInput').value.replace(/\D/g, '');
+            const password = document.getElementById('loginPassInput').value.trim();
+
+            if (!phone || !password) {
+                showToast('Vui lòng nhập SĐT và Mật khẩu!', 'warning');
+                return;
+            }
+
+            const user = appData.users.find(u => u.phone === phone && u.password === password);
+            if (!user) {
+                showToast('Sai số điện thoại hoặc mật khẩu!', 'error');
+                return;
+            }
+
+            localStorage.setItem(SESSION_USER_KEY, user.phone);
+            closeAuthModal();
+            updateUserUI();
+            showToast(`Đăng nhập thành công! Xin chào ${user.fullName}.`, 'success');
+        }
+
+        function handleUserLogout() {
+            localStorage.removeItem(SESSION_USER_KEY);
+            toggleUserDropdown(true);
+            updateUserUI();
+            switchMainTab('free');
+            showToast('Đã đăng xuất tài khoản!', 'info');
+        }
+
+        function toggleUserDropdown(forceClose = false) {
+            const menu = document.getElementById('userDropdownMenu');
+            if (forceClose) {
+                menu.classList.add('hidden');
+            } else {
+                menu.classList.toggle('hidden');
+            }
+        }
+
+        function updateUserUI() {
+            const user = getCurrentUser();
+            const guestBox = document.getElementById('headerGuestActions');
+            const userBox = document.getElementById('headerUserStatus');
+
+            if (!user) {
+                guestBox.classList.remove('hidden');
+                userBox.classList.add('hidden');
+                document.getElementById('depCurrentBalance').innerText = '0đ';
+                document.getElementById('affAvailableBalance').innerText = '0đ';
+                document.getElementById('affInvitedCount').innerText = '0 người';
+                document.getElementById('affTotalEarned').innerText = '0đ';
+                document.getElementById('affTotalWithdrawn').innerText = '0đ';
+                document.getElementById('affRefCodeText').innerText = 'ĐĂNG NHẬP ĐỂ XEM';
+                document.getElementById('affRefLinkText').innerText = 'Đăng nhập để tạo link giới thiệu...';
+                renderUserDepositHistory();
+                renderUserWithdrawHistory();
+                renderUserOrders();
+                return;
+            }
+
+            guestBox.classList.add('hidden');
+            userBox.classList.remove('hidden');
+
+            const formattedBalance = formatCurrency(user.balance);
+            document.getElementById('headerUserName').innerText = user.fullName;
+            document.getElementById('headerMainBalance').innerText = formattedBalance;
+            document.getElementById('headerCommBalance').innerText = formatCurrency(user.commissionBalance);
+
+            document.getElementById('dropUserFullName').innerText = user.fullName;
+            document.getElementById('dropUserPhone').innerText = user.phone;
+            document.getElementById('dropMainBal').innerText = formatCurrency(user.balance);
+            document.getElementById('dropCommBal').innerText = formatCurrency(user.commissionBalance);
+
+            // Cập nhật tab Nạp tiền
+            document.getElementById('depCurrentBalance').innerText = formatCurrency(user.balance);
+            updateDepositQrPreview();
+
+            // Cập nhật tab Cộng tác viên & Rút tiền
+            const invitedUsers = appData.users.filter(u => u.referredBy === user.refCode);
+            const withdrawnSum = appData.withdraws
+                .filter(w => w.userPhone === user.phone && w.status === 'approved')
+                .reduce((acc, cur) => acc + cur.amount, 0);
+
+            document.getElementById('affAvailableBalance').innerText = formatCurrency(user.commissionBalance);
+            document.getElementById('withdrawBoxCommBal').innerText = formatCurrency(user.commissionBalance);
+            document.getElementById('affInvitedCount').innerText = `${invitedUsers.length} người`;
+            document.getElementById('affTotalEarned').innerText = formatCurrency(user.totalCommissionEarned || user.commissionBalance);
+            document.getElementById('affTotalWithdrawn').innerText = formatCurrency(withdrawnSum);
+
+            document.getElementById('affRefCodeText').innerText = user.refCode;
+            const baseUrl = window.location.href.split('?')[0];
+            document.getElementById('affRefLinkText').innerText = `${baseUrl}?ref=${user.refCode}`;
+
+            // Điền sẵn ngân hàng đã lưu của user
+            if (user.bankName) {
+                document.getElementById('userBankNameSelect').value = user.bankName;
+                document.getElementById('userBankAccNoInput').value = user.bankAccountNo || '';
+                document.getElementById('userBankHolderInput').value = user.bankAccountHolder || '';
+                document.getElementById('linkedBankDetailText').innerHTML = `
+                    <span class="text-emerald-400">${user.bankName}</span> — 
+                    <span class="font-mono text-cyan-400">${user.bankAccountNo}</span> — 
+                    <span class="text-white uppercase">${user.bankAccountHolder}</span>
+                `;
+            } else {
+                document.getElementById('linkedBankDetailText').innerText = 'Chưa liên kết ngân hàng. Vui lòng thêm bên trái!';
+            }
+
+            renderUserDepositHistory();
+            renderUserWithdrawHistory();
+            renderUserOrders();
+        }
+
+        // ==========================================
+        // 4. LUỒNG HƯỚNG DẪN 3 BƯỚC & BÀI TEST CHỐNG KHÓA MÁY
+        // ==========================================
+        let completedSteps = { 1: false, 2: false, 3: false };
+        let activeTimers = {};
+
+        function startStepTimer(stepNum) {
+            if (completedSteps[stepNum] || activeTimers[stepNum]) return;
+
+            const btn = document.getElementById(`btnStep${stepNum}`);
+            let secondsLeft = 4;
+
+            btn.disabled = true;
+            btn.className = 'w-full py-2.5 px-3 rounded-xl bg-amber-600/30 text-amber-300 border border-amber-500/40 font-semibold text-xs cursor-wait';
+            btn.innerHTML = `<i class="fa-solid fa-hourglass-half fa-spin mr-1"></i> Đang đọc hướng dẫn (${secondsLeft}s)...`;
+
+            activeTimers[stepNum] = setInterval(() => {
+                secondsLeft--;
+                if (secondsLeft > 0) {
+                    btn.innerHTML = `<i class="fa-solid fa-hourglass-half fa-spin mr-1"></i> Đang đọc hướng dẫn (${secondsLeft}s)...`;
+                } else {
+                    clearInterval(activeTimers[stepNum]);
+                    delete activeTimers[stepNum];
+                    completeStep(stepNum);
+                }
+            }, 1000);
+        }
+
+        function completeStep(stepNum) {
+            completedSteps[stepNum] = true;
+            const btn = document.getElementById(`btnStep${stepNum}`);
+            const box = document.getElementById(`guideBox${stepNum}`);
+            const icon = document.getElementById(`iconStep${stepNum}`);
+
+            btn.className = 'w-full py-2.5 px-3 rounded-xl bg-emerald-600/20 text-emerald-400 border border-emerald-500/40 font-bold text-xs cursor-default';
+            btn.innerHTML = `<i class="fa-solid fa-check mr-1"></i> Đã Hoàn Thành Bước ${stepNum}`;
+            box.classList.add('border-emerald-500/40');
+            icon.className = 'fa-solid fa-circle-check text-emerald-400';
+
+            const nextStep = stepNum + 1;
+            if (nextStep <= 3) {
+                const nextBox = document.getElementById(`guideBox${nextStep}`);
+                const nextBtn = document.getElementById(`btnStep${nextStep}`);
+                nextBox.classList.remove('opacity-75');
+                nextBtn.disabled = false;
+                nextBtn.className = 'w-full py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs transition';
+                nextBtn.innerText = `Tôi đã hiểu Bước ${nextStep}`;
+            }
+
+            const count = Object.values(completedSteps).filter(Boolean).length;
+            document.getElementById('guideProgressBadge').innerText = `Đã đọc: ${count} / 3 bước`;
+
+            if (count === 3) {
+                const confirmBtn = document.getElementById('btnConfirmGuide');
+                confirmBtn.disabled = false;
+                confirmBtn.className = 'w-full sm:w-auto py-3 px-6 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-blue-600/25 transition flex items-center justify-center gap-2 cursor-pointer';
+                confirmBtn.innerHTML = `<i class="fa-solid fa-arrow-down"></i> Xác Nhận Đã Đọc Hướng Dẫn`;
+                showToast('Tuyệt vời! Hãy bấm "Xác Nhận Đã Đọc Hướng Dẫn" bên dưới.', 'success');
+            }
+        }
+
+        function unlockQuizSection() {
+            const quizCard = document.getElementById('quizSectionCard');
+            quizCard.classList.remove('hidden');
+            quizCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        let quizPenaltyTimer = null;
+
+        function triggerQuizPenalty(reasonMsg) {
+            const banner = document.getElementById('quizPenaltyBanner');
+            const titleEl = document.getElementById('quizPenaltyTitle');
+            const descEl = document.getElementById('quizPenaltyDesc');
+            const submitBtn = document.getElementById('btnSubmitQuiz');
+
+            titleEl.innerText = 'Ngu! Xem lại hướng dẫn đi rồi quay lại đây trả lời!';
+            banner.classList.remove('hidden');
+
+            showToast('Ngu! Xem lại hướng dẫn đi rồi quay lại đây trả lời!', 'error');
+
+            let penaltyLeft = 10;
+            submitBtn.disabled = true;
+            submitBtn.className = 'w-full sm:w-auto py-3 px-8 rounded-xl bg-red-900/70 border border-red-500/50 text-red-200 font-bold text-sm cursor-not-allowed transition flex items-center justify-center gap-2';
+            submitBtn.innerHTML = `<i class="fa-solid fa-ban"></i> Bị phạt vì ngu — Đợi ${penaltyLeft}s`;
+            descEl.innerHTML = `${reasonMsg} Đợi hết <strong class="text-amber-300">${penaltyLeft}s</strong> phạt rồi chọn lại cho đúng!`;
+
+            if (quizPenaltyTimer) clearInterval(quizPenaltyTimer);
+            quizPenaltyTimer = setInterval(() => {
+                penaltyLeft--;
+                if (penaltyLeft > 0) {
+                    submitBtn.innerHTML = `<i class="fa-solid fa-ban"></i> Bị phạt vì ngu — Đợi ${penaltyLeft}s`;
+                    descEl.innerHTML = `${reasonMsg} Đợi hết <strong class="text-amber-300">${penaltyLeft}s</strong> phạt rồi chọn lại cho đúng!`;
+                } else {
+                    clearInterval(quizPenaltyTimer);
+                    quizPenaltyTimer = null;
+                    submitBtn.disabled = false;
+                    submitBtn.className = 'w-full sm:w-auto py-3 px-8 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 transition flex items-center justify-center gap-2 cursor-pointer';
+                    submitBtn.innerHTML = `<i class="fa-solid fa-unlock-keyhole"></i> Kiểm Tra & Mở Khóa Bảng Giá Mua`;
+                    descEl.innerHTML = `Hết thời gian phạt! Hãy đọc kỹ lại câu hỏi và chọn đáp án đúng.`;
+                }
+            }, 1000);
+        }
+
+        function submitQuiz() {
+            if (quizPenaltyTimer) return;
+
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            const q2 = document.querySelector('input[name="q2"]:checked');
+
+            if (!q1 || !q2) {
+                triggerQuizPenalty('Ngu! Chưa chọn đủ đáp án 2 câu mà đã bấm kiểm tra.');
+                return;
+            }
+            if (q1.value !== 'correct') {
+                triggerQuizPenalty('Ngu! Câu 1 sai bét rồi, phải bấm "Các lựa chọn khác" để tránh khóa máy.');
+                return;
+            }
+            if (q2.value !== 'correct') {
+                triggerQuizPenalty('Ngu! Câu 2 sai rồi, phải chọn "Không nâng cấp" ở màn hình tiếp theo.');
+                return;
+            }
+
+            document.getElementById('quizPenaltyBanner').classList.add('hidden');
+            showToast('Đúng rồi! Đã mở khóa bảng giá mua ID Apple & iCloud VIP.', 'success');
+
+            const accSection = document.getElementById('accountListSection');
+            accSection.classList.remove('hidden');
+            renderPublicVipPackages();
+            renderPublicAccounts();
+            accSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // ==========================================
+        // 5. NẠP TIỀN VÀO WEB (PHÊ DUYỆT THỦ CÔNG)
+        // ==========================================
+        function selectDepositPreset(amount) {
+            document.getElementById('depositAmountInput').value = amount;
+            document.querySelectorAll('.dep-preset-btn').forEach(btn => {
+                const btnVal = parseInt(btn.innerText.replace(/\D/g, ''), 10);
+                if (btnVal === amount) {
+                    btn.className = 'dep-preset-btn py-2.5 rounded-xl bg-emerald-600/20 border-emerald-500 border text-xs font-bold text-emerald-300 transition';
+                } else {
+                    btn.className = 'dep-preset-btn py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-white transition';
+                }
+            });
+            updateDepositQrPreview();
+        }
+
+        function updateDepositQrPreview() {
+            const s = appData.settings;
+            const user = getCurrentUser();
+            const amount = Math.max(10000, parseInt(document.getElementById('depositAmountInput').value, 10) || 50000);
+            const note = user ? `NAP ${user.phone}` : `NAP WEB`;
+
+            document.getElementById('depBankDisplay').innerText = s.bankId === 'MOMO' ? 'MoMo (VietQR / Napas 247)' : s.bankId;
+            document.getElementById('depHolderDisplay').innerText = s.accountName;
+            document.getElementById('depAccNoDisplay').innerText = s.accountNo;
+            document.getElementById('depTransferNoteDisplay').innerText = note;
+            document.getElementById('depQrHolderCaption').innerText = s.accountName;
+            document.getElementById('depQrAmountCaption').innerText = formatCurrency(amount);
+
+            const qrImg = document.getElementById('depositQrImg');
+            if (s.customQrUrl && s.customQrUrl.trim() !== '') {
+                qrImg.src = s.customQrUrl.trim();
+            } else {
+                const encodedInfo = encodeURIComponent(note);
+                const encodedName = encodeURIComponent(s.accountName);
+                qrImg.src = `https://img.vietqr.io/image/${s.bankId}-${s.accountNo}-compact2.png?amount=${amount}&addInfo=${encodedInfo}&accountName=${encodedName}`;
+            }
+        }
+
+        function submitDepositRequest() {
+            const user = getCurrentUser();
+            if (!user) {
+                showToast('Vui lòng Đăng nhập hoặc Đăng ký trước khi tạo lệnh nạp tiền!', 'warning');
+                openAuthModal('login');
+                return;
+            }
+
+            const amount = parseInt(document.getElementById('depositAmountInput').value, 10);
+            if (isNaN(amount) || amount < 10000) {
+                showToast('Số tiền nạp tối thiểu là 10.000đ!', 'warning');
+                return;
+            }
+
+            const orderCode = 'NAP' + Math.floor(100000 + Math.random() * 900000);
+            const transferNote = `NAP ${user.phone} ${orderCode}`;
+
+            appData.deposits.unshift({
+                id: orderCode,
+                userPhone: user.phone,
+                userName: user.fullName,
+                amount,
+                transferNote,
+                status: 'pending',
+                createdAt: getNowFormatted()
+            });
+
+            document.getElementById('depTransferNoteDisplay').innerText = transferNote;
+            document.getElementById('depQrAmountCaption').innerText = formatCurrency(amount);
+            document.getElementById('depQrHolderCaption').innerText = appData.settings.accountName;
+
+            const s = appData.settings;
+            const qrImg = document.getElementById('depositQrImg');
+            if (s.customQrUrl && s.customQrUrl.trim() !== '') {
+                qrImg.src = s.customQrUrl.trim();
+            } else {
+                const encodedInfo = encodeURIComponent(transferNote);
+                const encodedName = encodeURIComponent(s.accountName);
+                qrImg.src = `https://img.vietqr.io/image/${s.bankId}-${s.accountNo}-compact2.png?amount=${amount}&addInfo=${encodedInfo}&accountName=${encodedName}`;
+            }
+
+            const qrPanel = document.getElementById('depositQrPanel');
+            qrPanel.classList.remove('hidden');
+            qrPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            saveAppData();
+            triggerCornerBalanceHighlight();
+            showToast(`Đã tạo lệnh nạp ${formatCurrency(amount)} và hiện mã QR! Số dư hiện tại: ${formatCurrency(user.balance)}.`, 'success');
+        }
+
+        function renderUserDepositHistory() {
+            const tbody = document.getElementById('userDepositHistoryBody');
+            if (!tbody) return;
+
+            const user = getCurrentUser();
+            if (!user) {
+                tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-slate-500">Vui lòng đăng nhập để xem lịch sử nạp tiền.</td></tr>`;
+                return;
+            }
+
+            const list = appData.deposits.filter(d => d.userPhone === user.phone);
+            if (list.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-slate-500">Bạn chưa có giao dịch nạp tiền nào.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = list.map(d => {
+                let badge = `<span class="px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30 font-semibold">Chờ Admin duyệt</span>`;
+                if (d.status === 'approved') {
+                    badge = `<span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">Đã cộng tiền</span>`;
+                } else if (d.status === 'rejected') {
+                    badge = `<span class="px-2.5 py-1 rounded-full bg-red-500/15 text-red-400 border border-red-500/30 font-semibold">Từ chối</span>`;
+                }
+
+                return `
+                    <tr class="hover:bg-slate-900/50">
+                        <td class="py-3 px-3 font-mono font-bold text-slate-200">${d.id}</td>
+                        <td class="py-3 px-3 font-extrabold text-emerald-400">${formatCurrency(d.amount)}</td>
+                        <td class="py-3 px-3 font-mono text-slate-300">${d.transferNote}</td>
+                        <td class="py-3 px-3 text-slate-400">${d.createdAt}</td>
+                        <td class="py-3 px-3">${badge}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // ==========================================
+        // 6. CHIA SẺ HOA HỒNG & RÚT TIỀN (TỐI THIỂU 100K)
+        // ==========================================
+        function copyRefCode() {
+            const user = getCurrentUser();
+            if (!user) {
+                openAuthModal('login');
+                return;
+            }
+            copyToClipboard(user.refCode, `Đã sao chép Mã giới thiệu: ${user.refCode}`);
+        }
+
+        function copyRefLink() {
+            const user = getCurrentUser();
+            if (!user) {
+                openAuthModal('login');
+                return;
+            }
+            const link = document.getElementById('affRefLinkText').innerText;
+            copyToClipboard(link, 'Đã sao chép Link chia sẻ nhận hoa hồng!');
+        }
+
+        function saveUserBankInfo() {
+            const user = getCurrentUser();
+            if (!user) {
+                showToast('Vui lòng đăng nhập để lưu ngân hàng!', 'warning');
+                openAuthModal('login');
+                return;
+            }
+
+            const bankName = document.getElementById('userBankNameSelect').value;
+            const accNo = document.getElementById('userBankAccNoInput').value.trim();
+            const holder = document.getElementById('userBankHolderInput').value.trim().toUpperCase();
+
+            if (!bankName) {
+                showToast('Vui lòng chọn Ngân hàng nhận tiền!', 'warning');
+                return;
+            }
+            if (!accNo || accNo.length < 5) {
+                showToast('Vui lòng nhập Số tài khoản ngân hàng hợp lệ!', 'warning');
+                return;
+            }
+            if (!holder || holder.length < 3) {
+                showToast('Vui lòng nhập Tên chủ tài khoản (viết hoa không dấu)!', 'warning');
+                return;
+            }
+
+            user.bankName = bankName;
+            user.bankAccountNo = accNo;
+            user.bankAccountHolder = holder;
+
+            saveAppData();
+            showToast('Đã lưu thông tin ngân hàng nhận hoa hồng!', 'success');
+        }
+
+        function fillMaxWithdraw() {
+            const user = getCurrentUser();
+            if (!user) return;
+            document.getElementById('withdrawAmountInput').value = user.commissionBalance;
+        }
+
+        function submitWithdrawRequest() {
+            const user = getCurrentUser();
+            if (!user) {
+                showToast('Vui lòng đăng nhập để rút hoa hồng!', 'warning');
+                openAuthModal('login');
+                return;
+            }
+
+            if (!user.bankName || !user.bankAccountNo || !user.bankAccountHolder) {
+                showToast('Bạn chưa thêm thông tin ngân hàng! Vui lòng lưu ngân hàng bên trái trước.', 'warning');
+                return;
+            }
+
+            const amount = parseInt(document.getElementById('withdrawAmountInput').value, 10);
+            if (isNaN(amount) || amount < 100000) {
+                showToast('Số tiền rút hoa hồng tối thiểu là 100.000đ!', 'error');
+                return;
+            }
+
+            if (user.commissionBalance < 100000) {
+                showToast(`Số dư hoa hồng của bạn (${formatCurrency(user.commissionBalance)}) chưa đạt mức rút tối thiểu 100.000đ!`, 'error');
+                return;
+            }
+
+            if (amount > user.commissionBalance) {
+                showToast('Số tiền rút vượt quá số dư hoa hồng hiện có!', 'error');
+                return;
+            }
+
+            // Trừ tạm số dư hoa hồng và tạo lệnh rút chờ duyệt
+            user.commissionBalance -= amount;
+
+            const wId = 'RUT' + Math.floor(100000 + Math.random() * 900000);
+            appData.withdraws.unshift({
+                id: wId,
+                userPhone: user.phone,
+                userName: user.fullName,
+                amount,
+                bankName: user.bankName,
+                bankAccountNo: user.bankAccountNo,
+                bankAccountHolder: user.bankAccountHolder,
+                status: 'pending',
+                createdAt: getNowFormatted()
+            });
+
+            document.getElementById('withdrawAmountInput').value = '';
+            saveAppData();
+            showToast(`Đã tạo lệnh rút ${formatCurrency(amount)} về ${user.bankName}! Chờ Admin chuyển khoản.`, 'success');
+        }
+
+        function renderUserWithdrawHistory() {
+            const tbody = document.getElementById('userWithdrawHistoryBody');
+            if (!tbody) return;
+
+            const user = getCurrentUser();
+            if (!user) {
+                tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-slate-500">Vui lòng đăng nhập để xem lịch sử rút hoa hồng.</td></tr>`;
+                return;
+            }
+
+            const list = appData.withdraws.filter(w => w.userPhone === user.phone);
+            if (list.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-slate-500">Bạn chưa có lệnh rút hoa hồng nào.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = list.map(w => {
+                let badge = `<span class="px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30 font-semibold">Chờ chuyển khoản</span>`;
+                if (w.status === 'approved') {
+                    badge = `<span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">Đã thanh toán</span>`;
+                } else if (w.status === 'rejected') {
+                    badge = `<span class="px-2.5 py-1 rounded-full bg-red-500/15 text-red-400 border border-red-500/30 font-semibold">Từ chối (Đã hoàn tiền)</span>`;
+                }
+
+                return `
+                    <tr class="hover:bg-slate-900/50">
+                        <td class="py-3 px-3 font-mono font-bold text-slate-200">${w.id}</td>
+                        <td class="py-3 px-3 font-extrabold text-amber-400">${formatCurrency(w.amount)}</td>
+                        <td class="py-3 px-3 text-slate-300">${w.bankName} - <span class="font-mono text-cyan-400">${w.bankAccountNo}</span> (${w.bankAccountHolder})</td>
+                        <td class="py-3 px-3 text-slate-400">${w.createdAt}</td>
+                        <td class="py-3 px-3">${badge}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // ==========================================
+        // 7. MUA GÓI BẰNG SỐ DƯ WEB & LỊCH SỬ ĐƠN HÀNG
+        // ==========================================
+        function openPaymentModal(title, amount) {
+            currentSelectedPackage = { title, amount };
+            const s = appData.settings;
+            const user = getCurrentUser();
+            const cleanNote = title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z0-9 ]/g, '').toUpperCase().slice(0, 22);
+
+            document.getElementById('payPackageTitle').innerText = `${title} (${formatCurrency(amount)})`;
+            document.getElementById('modalPayBtnPrice').innerText = formatCurrency(amount);
+            document.getElementById('modalUserBalDisplay').innerText = user ? formatCurrency(user.balance) : 'Chưa đăng nhập';
+
+            document.getElementById('payAccountHolder').innerText = s.accountName;
+            document.getElementById('payAccountNumber').innerText = s.accountNo;
+            document.getElementById('payAmountText').innerText = formatCurrency(amount);
+            document.getElementById('payTransferNote').innerText = cleanNote;
+
+            const qrImg = document.getElementById('qrCodeImg');
+            if (s.customQrUrl && s.customQrUrl.trim() !== '') {
+                qrImg.src = s.customQrUrl.trim();
+            } else {
+                const encodedInfo = encodeURIComponent(cleanNote);
+                const encodedName = encodeURIComponent(s.accountName);
+                qrImg.src = `https://img.vietqr.io/image/${s.bankId}-${s.accountNo}-compact2.png?amount=${amount}&addInfo=${encodedInfo}&accountName=${encodedName}`;
+            }
+
+            const modal = document.getElementById('paymentModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePaymentModal() {
+            const modal = document.getElementById('paymentModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function purchasePackageWithBalance() {
+            const user = getCurrentUser();
+            if (!user) {
+                closePaymentModal();
+                showToast('Vui lòng đăng nhập để thanh toán bằng số dư!', 'warning');
+                openAuthModal('login');
+                return;
+            }
+            if (!currentSelectedPackage) return;
+
+            const { title, amount } = currentSelectedPackage;
+            if (user.balance < amount) {
+                closePaymentModal();
+                showToast(`Số dư của bạn (${formatCurrency(user.balance)}) không đủ để mua gói ${formatCurrency(amount)}. Vui lòng nạp thêm tiền!`, 'error');
+                switchMainTab('deposit');
+                return;
+            }
+
+            // Trừ tiền và cấp ngẫu nhiên 1 tài khoản từ kho
+            user.balance -= amount;
+            const activeAccs = appData.accounts.filter(a => a.status === 'active');
+            const assignedAcc = activeAccs.length > 0
+                ? activeAccs[Math.floor(Math.random() * activeAccs.length)]
+                : { email: 'Liên hệ Zalo 0354119216 nhận ID', pass: 'Đang cấp phát' };
+
+            const orderId = 'ORD' + Math.floor(100000 + Math.random() * 900000);
+            appData.orders.unshift({
+                id: orderId,
+                userPhone: user.phone,
+                packageName: title,
+                price: amount,
+                accEmail: assignedAcc.email,
+                accPass: assignedAcc.pass,
+                createdAt: getNowFormatted()
+            });
+
+            saveAppData();
+            closePaymentModal();
+            switchMainTab('orders');
+            showToast(`Mua thành công gói "${title}"! Xem thông tin ID bên dưới.`, 'success');
+        }
+
+        function renderUserOrders() {
+            const box = document.getElementById('userOrdersList');
+            if (!box) return;
+
+            const user = getCurrentUser();
+            if (!user) {
+                box.innerHTML = `<div class="py-8 text-center text-xs text-slate-400">Vui lòng đăng nhập để xem lịch sử đơn hàng đã mua.</div>`;
+                return;
+            }
+
+            const myOrders = appData.orders.filter(o => o.userPhone === user.phone);
+            if (myOrders.length === 0) {
+                box.innerHTML = `<div class="py-8 text-center text-xs text-slate-400">Bạn chưa mua gói ID Apple / iCloud nào.</div>`;
+                return;
+            }
+
+            box.innerHTML = myOrders.map(o => `
+                <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="font-mono text-xs text-cyan-400 font-bold">#${o.id}</span>
+                            <span class="font-bold text-sm text-white">${o.packageName}</span>
+                            <span class="text-xs font-bold text-amber-400">(${formatCurrency(o.price)})</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">Thời gian mua: ${o.createdAt}</p>
+                    </div>
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 space-y-1.5 text-xs min-w-[250px]">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-slate-400">ID:</span>
+                            <span class="font-mono font-bold text-emerald-400">${o.accEmail}</span>
+                            <button onclick="copyToClipboard('${o.accEmail}', 'Đã copy ID Apple!')" class="px-2 py-0.5 rounded bg-slate-800 text-[11px]">Copy</button>
+                        </div>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-slate-400">Pass:</span>
+                            <span class="font-mono font-bold text-amber-300">${o.accPass}</span>
+                            <button onclick="copyToClipboard('${o.accPass}', 'Đã copy Mật khẩu!')" class="px-2 py-0.5 rounded bg-slate-800 text-[11px]">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ==========================================
+        // 8. HIỂN THỊ DỮ LIỆU RA GIAO DIỆN CHÍNH
+        // ==========================================
+        function formatPhone(phone) {
+            const clean = (phone || '').replace(/\D/g, '');
+            if (clean.length === 10) {
+                return `${clean.slice(0, 4)}.${clean.slice(4, 7)}.${clean.slice(7)}`;
+            }
+            return phone;
+        }
+
+        function formatCurrency(num) {
+            return Number(num || 0).toLocaleString('vi-VN') + 'đ';
+        }
+
+        function applySettingsToUI() {
+            const s = appData.settings;
+            const formattedPhone = formatPhone(s.phone);
+            const cleanPhone = (s.phone || '0354119216').replace(/\D/g, '');
+            const emailAddr = (s.email || 'hcacem75@gmail.com').trim();
+            const rate = s.commissionRate || 20;
+
+            document.getElementById('headerShopName').innerText = s.shopName;
+            document.getElementById('footerShopName').innerText = s.shopName;
+            document.getElementById('heroPhoneDisplay').innerText = formattedPhone;
+            document.getElementById('heroEmailDisplay').innerText = emailAddr;
+            document.getElementById('footerPhoneText').innerText = formattedPhone;
+            document.getElementById('footerEmailText').innerText = emailAddr;
+            document.getElementById('welcomeNoticeText').innerText = s.notice;
+
+            document.getElementById('heroCommRateText').innerText = `${rate}%`;
+            document.getElementById('affRateBadge').innerText = `${rate}%`;
+            document.getElementById('affDescRate').innerText = rate;
+
+            const zaloUrl = `https://zalo.me/${cleanPhone}`;
+            const telUrl = `tel:${cleanPhone}`;
+            const mailUrl = `mailto:${emailAddr}`;
+
+            document.getElementById('heroZaloLink').href = zaloUrl;
+            document.getElementById('heroMailLink').href = mailUrl;
+            document.getElementById('footerZaloLink').href = zaloUrl;
+            document.getElementById('footerMailLink').href = mailUrl;
+            document.getElementById('depZaloSupportBtn').href = zaloUrl;
+            document.getElementById('payZaloConfirmBtn').href = zaloUrl;
+            document.getElementById('payMailConfirmBtn').href = mailUrl;
+
+            document.getElementById('footerPhoneLink').href = telUrl;
+            document.getElementById('payCallConfirmBtn').href = telUrl;
+
+            renderPublicAccounts();
+            renderPublicVipPackages();
+        }
+
+        function renderPublicAccounts() {
+            const grid = document.getElementById('publicAccountsGrid');
+            if (!grid) return;
+
+            if (appData.accounts.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-8 text-slate-400 text-xs">Hiện chưa có tài khoản nào được đăng.</div>`;
+                return;
+            }
+
+            grid.innerHTML = appData.accounts.map((acc, index) => {
+                const emailParts = acc.email.split('@');
+                const maskedEmail = emailParts.length === 2
+                    ? `${emailParts[0].slice(0, 4)}***@${emailParts[1]}`
+                    : `${acc.email.slice(0, 5)}***`;
+
+                let statusBadge = acc.status === 'active'
+                    ? `<span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-semibold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Sẵn hàng</span>`
+                    : `<span class="px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30 text-[11px] font-semibold">Đang bảo trì</span>`;
+
+                const defaultPkg = appData.vipPackages[0] || { name: 'Mua Tài Khoản ID Apple VIP', price: 20000 };
+
+                return `
+                    <div class="bg-slate-900/95 border border-slate-700/80 rounded-2xl p-4 space-y-3.5 transition hover:border-amber-500/40">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-bold text-slate-200">Kho Tài Khoản #${index + 1}</span>
+                            ${statusBadge}
+                        </div>
+                        <div class="text-[11px] text-sky-400 bg-sky-500/10 border border-sky-500/20 px-3 py-1.5 rounded-lg truncate">
+                            <i class="fa-solid fa-layer-group mr-1"></i> ${acc.apps || 'Shadowrocket & iCloud VIP'}
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 gap-2">
+                                <div class="truncate">
+                                    <span class="block text-[10px] text-slate-500 uppercase">Tài Khoản (Ẩn trước khi mua)</span>
+                                    <span class="text-xs sm:text-sm font-mono font-semibold text-slate-300">${maskedEmail}</span>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-amber-400 text-[11px] font-semibold">Trả phí</span>
+                            </div>
+                            <div class="flex items-center justify-between bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 gap-2">
+                                <div class="truncate">
+                                    <span class="block text-[10px] text-slate-500 uppercase">Mật Khẩu</span>
+                                    <span class="text-xs sm:text-sm font-mono font-semibold text-red-400">••••••••••••</span>
+                                </div>
+                                <button onclick="openPaymentModal('${defaultPkg.name.replace(/'/g, "\\'")}', ${defaultPkg.price})" class="shrink-0 px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold transition">
+                                    <i class="fa-solid fa-cart-shopping mr-1"></i> Mua Ngay
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function buildPackageCardsHtml() {
+            return appData.vipPackages.map((pkg, idx) => {
+                const isPopular = idx === 1;
+                return `
+                    <div class="rounded-2xl bg-slate-900/95 border ${isPopular ? 'border-amber-500/70 shadow-lg shadow-amber-500/10' : 'border-slate-800'} p-5 flex flex-col justify-between gap-5 relative">
+                        ${isPopular ? '<span class="absolute -top-3 right-4 px-3 py-0.5 rounded-full bg-amber-500 text-slate-950 font-extrabold text-[10px] uppercase">Bán chạy nhất</span>' : ''}
+                        <div class="space-y-3">
+                            <h4 class="font-bold text-white text-base">${pkg.name}</h4>
+                            <div class="text-2xl font-extrabold text-amber-400">${formatCurrency(pkg.price)}</div>
+                            <p class="text-xs text-slate-400 leading-relaxed">${pkg.desc}</p>
+                        </div>
+                        <button onclick="openPaymentModal('${pkg.name.replace(/'/g, "\\'")}', ${pkg.price})" class="w-full py-3 px-4 rounded-xl ${isPopular ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold' : 'bg-blue-600 hover:bg-blue-500 text-white font-bold'} text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i> Mua Ngay
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderPublicVipPackages() {
+            const cardsHtml = buildPackageCardsHtml();
+            const grid = document.getElementById('publicVipGrid');
+            const unlockedGrid = document.getElementById('unlockedPaidPackagesGrid');
+            if (grid) grid.innerHTML = cardsHtml;
+            if (unlockedGrid) unlockedGrid.innerHTML = cardsHtml;
+        }
+
+        function switchMainTab(tab) {
+            const sections = {
+                free: document.getElementById('sectionFreeId'),
+                vip: document.getElementById('sectionVipPackages'),
+                deposit: document.getElementById('sectionDeposit'),
+                affiliate: document.getElementById('sectionAffiliate'),
+                orders: document.getElementById('sectionOrders')
+            };
+            const buttons = {
+                free: document.getElementById('navBtnFree'),
+                vip: document.getElementById('navBtnVip'),
+                deposit: document.getElementById('navBtnDeposit'),
+                affiliate: document.getElementById('navBtnAffiliate'),
+                orders: document.getElementById('navBtnOrders')
+            };
+
+            Object.keys(sections).forEach(key => {
+                if (key === tab) {
+                    sections[key].classList.remove('hidden');
+                    buttons[key].className = 'shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white transition';
+                } else {
+                    sections[key].classList.add('hidden');
+                    buttons[key].className = 'shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800/90 hover:bg-slate-700 text-slate-200 transition';
+                }
+            });
+
+            if (tab === 'deposit' || tab === 'affiliate' || tab === 'orders') {
+                updateUserUI();
+            }
+        }
+
+        function closeWelcomeModal(saveHide = false) {
+            const modal = document.getElementById('welcomeModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            if (saveHide) {
+                sessionStorage.setItem('hide_welcome_popup', '1');
+            }
+        }
+
+        // ==========================================
+        // 9. HỆ THỐNG ADMIN PANEL (MẬT KHẨU: @@123)
+        // ==========================================
+        let isAdminLoggedIn = false;
+
+        function openAdminModal() {
+            const modal = document.getElementById('adminModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            if (isAdminLoggedIn) {
+                showAdminDashboard();
+            } else {
+                document.getElementById('adminLoginView').classList.remove('hidden');
+                document.getElementById('adminDashboardView').classList.add('hidden');
+                document.getElementById('adminPasswordInput').value = '';
+                setTimeout(() => document.getElementById('adminPasswordInput').focus(), 100);
+            }
+        }
+
+        function closeAdminModal() {
+            const modal = document.getElementById('adminModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function handleAdminLogin() {
+            const inputPass = document.getElementById('adminPasswordInput').value;
+            if (inputPass === appData.settings.adminPass) {
+                isAdminLoggedIn = true;
+                showToast('Đăng nhập Admin thành công!', 'success');
+                showAdminDashboard();
+            } else {
+                showToast('Sai mật khẩu quản trị!', 'error');
+            }
+        }
+
+        function showAdminDashboard() {
+            document.getElementById('adminLoginView').classList.add('hidden');
+            document.getElementById('adminDashboardView').classList.remove('hidden');
+
+            const s = appData.settings;
+            document.getElementById('cfgShopName').value = s.shopName;
+            document.getElementById('cfgPhone').value = s.phone;
+            document.getElementById('cfgEmail').value = s.email || 'hcacem75@gmail.com';
+            document.getElementById('cfgCommRate').value = s.commissionRate || 20;
+            document.getElementById('cfgNotice').value = s.notice;
+            document.getElementById('cfgBankId').value = s.bankId;
+            document.getElementById('cfgAccountNo').value = s.accountNo;
+            document.getElementById('cfgAccountName').value = s.accountName;
+            document.getElementById('cfgCustomQrUrl').value = s.customQrUrl || '';
+            document.getElementById('cfgNewAdminPass').value = '';
+
+            refreshAllAdminViews();
+        }
+
+        function refreshAllAdminViews() {
+            document.getElementById('admCountUsers').innerText = appData.users.length;
+            document.getElementById('admCountPendingDep').innerText = appData.deposits.filter(d => d.status === 'pending').length;
+            document.getElementById('admCountPendingWith').innerText = appData.withdraws.filter(w => w.status === 'pending').length;
+
+            renderAdminUsersTable();
+            renderAdminDepositsTable();
+            renderAdminWithdrawsTable();
+            renderAdminAccounts();
+            renderAdminVipList();
+        }
+
+        function switchAdminTab(tabName) {
+            const map = {
+                users: ['admTabUsers', 'admTabBtnUsers'],
+                deposits: ['admTabDeposits', 'admTabBtnDeposits'],
+                withdraws: ['admTabWithdraws', 'admTabBtnWithdraws'],
+                accounts: ['admTabAccounts', 'admTabBtnAccounts'],
+                settings: ['admTabSettings', 'admTabBtnSettings']
+            };
+
+            Object.keys(map).forEach(k => {
+                const [viewId, btnId] = map[k];
+                const view = document.getElementById(viewId);
+                const btn = document.getElementById(btnId);
+                if (k === tabName) {
+                    view.classList.remove('hidden');
+                    btn.className = 'px-3 py-2 rounded-lg bg-blue-600 text-white font-bold text-xs transition flex items-center gap-1.5';
+                } else {
+                    view.classList.add('hidden');
+                    btn.className = 'px-3 py-2 rounded-lg text-slate-400 hover:text-white font-bold text-xs transition flex items-center gap-1.5';
+                }
+            });
+            refreshAllAdminViews();
+        }
+
+        // 1. Bảng Thành Viên (Hiện rõ SĐT, STK, Tên Tài Khoản, Số lần nạp tiền)
+        function renderAdminUsersTable() {
+            const tbody = document.getElementById('adminUsersTableBody');
+            if (!tbody) return;
+
+            const keyword = (document.getElementById('adminSearchUserInput')?.value || '').trim().toLowerCase();
+            const filtered = appData.users.filter(u =>
+                u.phone.includes(keyword) || u.fullName.toLowerCase().includes(keyword) || (u.bankAccountNo || '').includes(keyword)
+            );
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-500">Không tìm thấy thành viên nào.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map(u => {
+                const bankInfoHtml = u.bankName
+                    ? `<div class="space-y-0.5">
+                           <div class="font-bold text-blue-400">${u.bankName}</div>
+                           <div class="font-mono text-cyan-300">STK: ${u.bankAccountNo}</div>
+                           <div class="text-[11px] text-white uppercase">Tên TK: ${u.bankAccountHolder}</div>
+                       </div>`
+                    : `<span class="text-slate-500 italic">Chưa thêm ngân hàng</span>`;
+
+                return `
+                    <tr class="hover:bg-slate-900/60 align-top">
+                        <td class="py-3 px-3">
+                            <div class="font-bold text-white">${u.fullName}</div>
+                            <div class="font-mono text-emerald-400 font-semibold">SĐT: ${u.phone}</div>
+                            <div class="text-[10px] text-slate-500">ĐK: ${u.createdAt || 'Mới'}</div>
+                        </td>
+                        <td class="py-3 px-3">
+                            <div class="font-mono text-amber-300 font-bold">${u.refCode}</div>
+                            <div class="text-[11px] text-slate-400">Người GT: ${u.referredBy || 'Không có'}</div>
+                        </td>
+                        <td class="py-3 px-3">
+                            <div class="text-slate-300">Chính: <strong class="text-emerald-400">${formatCurrency(u.balance)}</strong></div>
+                            <div class="text-slate-300">Hoa hồng: <strong class="text-amber-400">${formatCurrency(u.commissionBalance)}</strong></div>
+                        </td>
+                        <td class="py-3 px-3">
+                            <div class="font-extrabold text-white">${u.depositCount || 0} lần nạp</div>
+                            <div class="text-[11px] text-slate-400">Tổng: ${formatCurrency(u.totalDeposited || 0)}</div>
+                        </td>
+                        <td class="py-3 px-3">${bankInfoHtml}</td>
+                        <td class="py-3 px-3 text-right space-y-1">
+                            <button onclick="adminAdjustUserBalance('${u.phone}', 50000)" class="px-2 py-1 rounded bg-emerald-600/20 hover:bg-emerald-600/40 text-emerald-400 border border-emerald-500/30 text-[11px] font-bold">
+                                +50K
+                            </button>
+                            <button onclick="adminAdjustUserBalance('${u.phone}', -50000)" class="px-2 py-1 rounded bg-red-600/20 hover:bg-red-600/40 text-red-400 border border-red-500/30 text-[11px] font-bold">
+                                -50K
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function adminAdjustUserBalance(phone, delta) {
+            const user = appData.users.find(u => u.phone === phone);
+            if (!user) return;
+            user.balance = Math.max(0, (user.balance || 0) + delta);
+            saveAppData();
+            refreshAllAdminViews();
+            showToast(`Đã cập nhật số dư cho ${user.fullName} (${user.phone}): ${formatCurrency(user.balance)}`, 'success');
+        }
+
+        // 2. Duyệt Nạp Tiền Thủ Công (+ Tiền khách, + Số lần nạp, + Hoa hồng người giới thiệu)
+        function renderAdminDepositsTable() {
+            const tbody = document.getElementById('adminDepositsTableBody');
+            if (!tbody) return;
+
+            if (appData.deposits.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-500">Chưa có lệnh nạp tiền nào.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = appData.deposits.map(d => {
+                let statusBadge = `<span class="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-400 font-bold">Chờ duyệt</span>`;
+                let actions = `
+                    <div class="flex justify-end gap-1.5">
+                        <button onclick="adminApproveDeposit('${d.id}')" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px]">
+                            <i class="fa-solid fa-check mr-1"></i>Phê Duyệt
+                        </button>
+                        <button onclick="adminRejectDeposit('${d.id}')" class="px-2.5 py-1.5 rounded-lg bg-red-600/20 hover:bg-red-600/40 text-red-400 border border-red-500/30 font-bold text-[11px]">
+                            Từ Chối
+                        </button>
+                    </div>
+                `;
+
+                if (d.status === 'approved') {
+                    statusBadge = `<span class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-bold">Đã duyệt</span>`;
+                    actions = `<span class="text-[11px] text-slate-500">Hoàn tất</span>`;
+                } else if (d.status === 'rejected') {
+                    statusBadge = `<span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-400 font-bold">Đã từ chối</span>`;
+                    actions = `<span class="text-[11px] text-slate-500">Đã hủy</span>`;
+                }
+
+                return `
+                    <tr class="hover:bg-slate-900/60">
+                        <td class="py-3 px-3">
+                            <div class="font-mono font-bold text-white">${d.id}</div>
+                            <div class="text-[10px] text-slate-500">${d.createdAt}</div>
+                        </td>
+                        <td class="py-3 px-3">
+                            <div class="font-bold text-slate-200">${d.userName}</div>
+                            <div class="font-mono text-emerald-400">${d.userPhone}</div>
+                        </td>
+                        <td class="py-3 px-3 font-extrabold text-emerald-400 text-sm">${formatCurrency(d.amount)}</td>
+                        <td class="py-3 px-3 font-mono text-slate-300">${d.transferNote}</td>
+                        <td class="py-3 px-3">${statusBadge}</td>
+                        <td class="py-3 px-3 text-right">${actions}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function adminApproveDeposit(depId) {
+            const dep = appData.deposits.find(d => d.id === depId);
+            if (!dep || dep.status !== 'pending') return;
+
+            dep.status = 'approved';
+
+            const user = appData.users.find(u => u.phone === dep.userPhone);
+            let commMsg = '';
+            if (user) {
+                user.balance = (user.balance || 0) + dep.amount;
+                user.depositCount = (user.depositCount || 0) + 1;
+                user.totalDeposited = (user.totalDeposited || 0) + dep.amount;
+
+                // Tính hoa hồng cho người giới thiệu nếu có
+                if (user.referredBy) {
+                    const referrer = appData.users.find(u => u.refCode === user.referredBy);
+                    if (referrer) {
+                        const rate = (appData.settings.commissionRate || 20) / 100;
+                        const commAmount = Math.round(dep.amount * rate);
+                        referrer.commissionBalance = (referrer.commissionBalance || 0) + commAmount;
+                        referrer.totalCommissionEarned = (referrer.totalCommissionEarned || 0) + commAmount;
+                        commMsg = ` & cộng ${formatCurrency(commAmount)} hoa hồng cho ${referrer.fullName} (${referrer.phone})`;
+                    }
+                }
+            }
+
+            saveAppData();
+            refreshAllAdminViews();
+            triggerCornerBalanceHighlight();
+            showToast(`Đã duyệt nạp ${formatCurrency(dep.amount)} cho ${dep.userPhone}${commMsg}!`, 'success');
+        }
+
+        function adminRejectDeposit(depId) {
+            const dep = appData.deposits.find(d => d.id === depId);
+            if (!dep || dep.status !== 'pending') return;
+            dep.status = 'rejected';
+            saveAppData();
+            refreshAllAdminViews();
+            showToast(`Đã từ chối lệnh nạp ${dep.id}.`, 'warning');
+        }
+
+        // 3. Duyệt Rút Hoa Hồng
+        function renderAdminWithdrawsTable() {
+            const tbody = document.getElementById('adminWithdrawsTableBody');
+            if (!tbody) return;
+
+            if (appData.withdraws.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-500">Chưa có lệnh rút hoa hồng nào.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = appData.withdraws.map(w => {
+                let statusBadge = `<span class="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-400 font-bold">Chờ chuyển</span>`;
+                let actions = `
+                    <div class="flex justify-end gap-1.5">
+                        <button onclick="adminApproveWithdraw('${w.id}')" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px]">
+                            Đã CK (Duyệt)
+                        </button>
+                        <button onclick="adminRejectWithdraw('${w.id}')" class="px-2.5 py-1.5 rounded-lg bg-red-600/20 hover:bg-red-600/40 text-red-400 border border-red-500/30 font-bold text-[11px]">
+                            Từ Chối
+                        </button>
+                    </div>
+                `;
+
+                if (w.status === 'approved') {
+                    statusBadge = `<span class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-bold">Đã thanh toán</span>`;
+                    actions = `<span class="text-[11px] text-slate-500">Hoàn tất</span>`;
+                } else if (w.status === 'rejected') {
+                    statusBadge = `<span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-400 font-bold">Từ chối</span>`;
+                    actions = `<span class="text-[11px] text-slate-500">Đã hoàn ví</span>`;
+                }
+
+                return `
+                    <tr class="hover:bg-slate-900/60">
+                        <td class="py-3 px-3">
+                            <div class="font-mono font-bold text-white">${w.id}</div>
+                            <div class="text-[10px] text-slate-500">${w.createdAt}</div>
+                        </td>
+                        <td class="py-3 px-3">
+                            <div class="font-bold text-slate-200">${w.userName}</div>
+                            <div class="font-mono text-emerald-400">${w.userPhone}</div>
+                        </td>
+                        <td class="py-3 px-3 font-extrabold text-amber-400 text-sm">${formatCurrency(w.amount)}</td>
+                        <td class="py-3 px-3">
+                            <div class="font-bold text-blue-400">${w.bankName}</div>
+                            <div class="flex items-center gap-1.5">
+                                <span class="font-mono text-cyan-300">${w.bankAccountNo}</span>
+                                <button onclick="copyToClipboard('${w.bankAccountNo}', 'Đã copy STK ${w.bankAccountNo}!')" class="px-1.5 py-0.5 rounded bg-slate-800 text-[10px] text-slate-200">Copy</button>
+                            </div>
+                            <div class="text-[11px] text-white uppercase">${w.bankAccountHolder}</div>
+                        </td>
+                        <td class="py-3 px-3">${statusBadge}</td>
+                        <td class="py-3 px-3 text-right">${actions}</td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function adminApproveWithdraw(wId) {
+            const w = appData.withdraws.find(item => item.id === wId);
+            if (!w || w.status !== 'pending') return;
+            w.status = 'approved';
+            saveAppData();
+            refreshAllAdminViews();
+            showToast(`Đã xác nhận thanh toán lệnh rút ${w.id} (${formatCurrency(w.amount)})!`, 'success');
+        }
+
+        function adminRejectWithdraw(wId) {
+            const w = appData.withdraws.find(item => item.id === wId);
+            if (!w || w.status !== 'pending') return;
+            w.status = 'rejected';
+
+            // Hoàn lại tiền hoa hồng cho thành viên
+            const user = appData.users.find(u => u.phone === w.userPhone);
+            if (user) {
+                user.commissionBalance = (user.commissionBalance || 0) + w.amount;
+            }
+            saveAppData();
+            refreshAllAdminViews();
+            showToast(`Đã từ chối lệnh rút ${w.id} và hoàn ${formatCurrency(w.amount)} vào ví hoa hồng.`, 'warning');
+        }
+
+        // 4. Quản lý Kho ID & Gói VIP
+        function renderAdminAccounts() {
+            const list = document.getElementById('adminAccountsList');
+            if (!list) return;
+
+            list.innerHTML = appData.accounts.map(acc => `
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div class="space-y-0.5">
+                        <div class="flex items-center gap-2">
+                            <span class="font-bold text-xs text-white">${acc.email}</span>
+                            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-800 text-amber-300">${acc.pass}</span>
+                        </div>
+                        <p class="text-[11px] text-slate-400">${acc.apps}</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <select onchange="adminChangeAccountStatus(${acc.id}, this.value)" class="px-2 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-white">
+                            <option value="active" ${acc.status === 'active' ? 'selected' : ''}>Sẵn hàng</option>
+                            <option value="maintenance" ${acc.status === 'maintenance' ? 'selected' : ''}>Bảo trì</option>
+                        </select>
+                        <button onclick="adminDeleteAccount(${acc.id})" class="p-1.5 rounded-lg bg-red-500/15 hover:bg-red-500/30 text-red-400 text-xs">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function adminAddAccount() {
+            const email = document.getElementById('newAccEmail').value.trim();
+            const pass = document.getElementById('newAccPass').value.trim();
+            const apps = document.getElementById('newAccApps').value.trim() || 'Shadowrocket, App Bản Quyền';
+            const status = document.getElementById('newAccStatus').value;
+
+            if (!email || !pass) {
+                showToast('Vui lòng nhập đầy đủ Email và Mật khẩu ID!', 'warning');
+                return;
+            }
+
+            appData.accounts.unshift({
+                id: Date.now(),
+                email,
+                pass,
+                apps,
+                status,
+                updatedAt: 'Sẵn hàng'
+            });
+
+            document.getElementById('newAccEmail').value = '';
+            document.getElementById('newAccPass').value = '';
+            document.getElementById('newAccApps').value = '';
+
+            saveAppData();
+            renderAdminAccounts();
+            showToast('Đã thêm tài khoản ID Apple mới!', 'success');
+        }
+
+        function adminChangeAccountStatus(id, newStatus) {
+            const acc = appData.accounts.find(a => a.id === id);
+            if (acc) {
+                acc.status = newStatus;
+                saveAppData();
+                showToast('Đã cập nhật trạng thái tài khoản!', 'success');
+            }
+        }
+
+        function adminDeleteAccount(id) {
+            appData.accounts = appData.accounts.filter(a => a.id !== id);
+            saveAppData();
+            renderAdminAccounts();
+            showToast('Đã xóa tài khoản!', 'success');
+        }
+
+        function renderAdminVipList() {
+            const list = document.getElementById('adminVipList');
+            if (!list) return;
+
+            list.innerHTML = appData.vipPackages.map(pkg => `
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 flex items-center justify-between gap-3">
+                    <div>
+                        <div class="font-bold text-xs text-white">${pkg.name} - <span class="text-amber-400">${formatCurrency(pkg.price)}</span></div>
+                        <p class="text-[11px] text-slate-400">${pkg.desc}</p>
+                    </div>
+                    <button onclick="adminDeleteVipPackage(${pkg.id})" class="p-1.5 rounded-lg bg-red-500/15 hover:bg-red-500/30 text-red-400 text-xs">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function adminAddVipPackage() {
+            const name = document.getElementById('newVipName').value.trim();
+            const price = parseInt(document.getElementById('newVipPrice').value, 10);
+            const desc = document.getElementById('newVipDesc').value.trim() || 'ID riêng tư tốc độ cao, bảo hành suốt thời gian thuê.';
+
+            if (!name || isNaN(price) || price <= 0) {
+                showToast('Vui lòng nhập Tên gói và Giá tiền hợp lệ!', 'warning');
+                return;
+            }
+
+            appData.vipPackages.push({ id: Date.now(), name, price, desc });
+            document.getElementById('newVipName').value = '';
+            document.getElementById('newVipPrice').value = '';
+            document.getElementById('newVipDesc').value = '';
+
+            saveAppData();
+            renderAdminVipList();
+            showToast('Đã thêm gói VIP mới!', 'success');
+        }
+
+        function adminDeleteVipPackage(id) {
+            appData.vipPackages = appData.vipPackages.filter(p => p.id !== id);
+            saveAppData();
+            renderAdminVipList();
+            showToast('Đã xóa gói VIP!', 'success');
+        }
+
+        // 5. Lưu cấu hình QR, SĐT, Hoa Hồng & Xuất HTML
+        function handleQrFileUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('cfgCustomQrUrl').value = e.target.result;
+                showToast('Đã tải ảnh QR lên! Bấm "Lưu Toàn Bộ Cài Đặt" để áp dụng.', 'success');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function saveAdminSettings() {
+            appData.settings.shopName = document.getElementById('cfgShopName').value.trim() || 'SHOP ID APPLE & ICLOUD VIP';
+            appData.settings.phone = document.getElementById('cfgPhone').value.trim() || '0354119216';
+            appData.settings.email = document.getElementById('cfgEmail').value.trim() || 'hcacem75@gmail.com';
+            appData.settings.commissionRate = Math.min(90, Math.max(1, parseInt(document.getElementById('cfgCommRate').value, 10) || 20));
+            appData.settings.notice = document.getElementById('cfgNotice').value.trim();
+            appData.settings.bankId = document.getElementById('cfgBankId').value;
+            appData.settings.accountNo = document.getElementById('cfgAccountNo').value.trim() || 'PSP2621315300000068';
+            appData.settings.accountName = document.getElementById('cfgAccountName').value.trim().toUpperCase() || 'DINH BAO TRUNG';
+            appData.settings.customQrUrl = document.getElementById('cfgCustomQrUrl').value.trim();
+
+            const newPass = document.getElementById('cfgNewAdminPass').value.trim();
+            if (newPass) {
+                appData.settings.adminPass = newPass;
+                document.getElementById('cfgNewAdminPass').value = '';
+            }
+
+            saveAppData();
+            showToast('Đã lưu toàn bộ cài đặt hệ thống!', 'success');
+        }
+
+        function exportSingleHtmlFile() {
+            try {
+                let htmlContent = document.documentElement.outerHTML;
+                const serializedData = JSON.stringify(appData, null, 4);
+                htmlContent = htmlContent.replace(
+                    /const defaultState = \{[\s\S]*?\n        \};/,
+                    `const defaultState = ${serializedData};`
+                );
+                const blob = new Blob(['<!DOCTYPE html>\n' + htmlContent], { type: 'text/html;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'shop-id-apple-full-system.html';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                showToast('Đã xuất file HTML lưu toàn bộ dữ liệu thành viên & cấu hình!', 'success');
+            } catch (e) {
+                showToast('Lỗi khi xuất file HTML!', 'error');
+            }
+        }
+
+        // ==========================================
+        // 10. KHỞI TẠO KHI TẢI TRANG
+        // ==========================================
+        window.addEventListener('DOMContentLoaded', () => {
+            installZoomBlockers();
+            applySettingsToUI();
+            updateUserUI();
+
+            // Kiểm tra link giới thiệu ?ref= trên URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const refCode = urlParams.get('ref');
+            if (refCode && !getCurrentUser()) {
+                openAuthModal('register');
+                document.getElementById('regRefCodeInput').value = refCode.toUpperCase();
+            } else if (!sessionStorage.getItem('hide_welcome_popup')) {
+                setTimeout(() => {
+                    const welcomeModal = document.getElementById('welcomeModal');
+                    welcomeModal.classList.remove('hidden');
+                    welcomeModal.classList.add('flex');
+                }, 400);
+            }
+        });
+    </script>
+</body>
+</html>
